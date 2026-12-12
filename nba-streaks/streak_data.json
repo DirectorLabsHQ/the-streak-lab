@@ -1,24 +1,6 @@
 {
-  "last_updated": "Dec 11, 2026 - 02:23 AM",
+  "last_updated": "Dec 12, 2026 - 02:13 AM",
   "players": [
-    {
-      "name": "Luka Doncic",
-      "team_code": "LAL",
-      "pts_heat": 100,
-      "reb_heat": 40,
-      "ast_heat": 100,
-      "tpm_heat": 60,
-      "last_game": "27 PTS, 10 REB, 8 AST"
-    },
-    {
-      "name": "Shai Gilgeous-Alexander",
-      "team_code": "OKC",
-      "pts_heat": 100,
-      "reb_heat": 10,
-      "ast_heat": 80,
-      "tpm_heat": 40,
-      "last_game": "23 PTS, 5 REB, 13 AST"
-    },
     {
       "name": "Victor Wembanyama",
       "team_code": "SA",
@@ -32,55 +14,55 @@
       "name": "Giannis Antetokounmpo",
       "team_code": "MIA",
       "pts_heat": 100,
-      "reb_heat": 100,
-      "ast_heat": 44,
+      "reb_heat": 90,
+      "ast_heat": 50,
       "tpm_heat": 0,
-      "last_game": "29 PTS, 13 REB, 3 AST"
+      "last_game": "21 PTS, 4 REB, 7 AST"
     },
     {
       "name": "Donovan Mitchell",
       "team_code": "CLE",
       "pts_heat": 100,
       "reb_heat": 0,
-      "ast_heat": 40,
-      "tpm_heat": 20,
-      "last_game": "31 PTS, 5 REB, 8 AST"
+      "ast_heat": 30,
+      "tpm_heat": 10,
+      "last_game": "20 PTS, 5 REB, 3 AST"
     },
     {
       "name": "Scottie Barnes",
       "team_code": "TOR",
       "pts_heat": 100,
-      "reb_heat": 37,
-      "ast_heat": 62,
-      "tpm_heat": 12,
-      "last_game": "54 PTS, 7 REB, 7 AST"
+      "reb_heat": 33,
+      "ast_heat": 66,
+      "tpm_heat": 11,
+      "last_game": "27 PTS, 6 REB, 11 AST"
     },
     {
-      "name": "Franz Wagner",
-      "team_code": "ORL",
-      "pts_heat": 90,
-      "reb_heat": 70,
+      "name": "Shai Gilgeous-Alexander",
+      "team_code": "OKC",
+      "pts_heat": 100,
+      "reb_heat": 20,
+      "ast_heat": 70,
+      "tpm_heat": 50,
+      "last_game": "25 PTS, 9 REB, 2 AST"
+    },
+    {
+      "name": "Luka Doncic",
+      "team_code": "LAL",
+      "pts_heat": 100,
+      "reb_heat": 40,
       "ast_heat": 100,
-      "tpm_heat": 10,
-      "last_game": "37 PTS, 7 REB, 7 AST"
+      "tpm_heat": 60,
+      "last_game": "27 PTS, 10 REB, 8 AST"
     },
     {
       "name": "Deni Avdija",
       "team_code": "POR",
       "pts_heat": 90,
-      "reb_heat": 80,
+      "reb_heat": 90,
       "ast_heat": 70,
       "tpm_heat": 60,
-      "last_game": "23 PTS, 9 REB, 5 AST"
-    },
-    {
-      "name": "Devin Booker",
-      "team_code": "PHX",
-      "pts_heat": 90,
-      "reb_heat": 0,
-      "ast_heat": 70,
-      "tpm_heat": 20,
-      "last_game": "31 PTS, 0 REB, 5 AST"
+      "last_game": "27 PTS, 9 REB, 4 AST"
     },
     {
       "name": "Jayson Tatum",
@@ -92,40 +74,13 @@
       "last_game": "33 PTS, 10 REB, 3 AST"
     },
     {
-      "name": "Jalen Brunson",
-      "team_code": "NY",
-      "pts_heat": 80,
-      "reb_heat": 10,
-      "ast_heat": 90,
-      "tpm_heat": 40,
-      "last_game": "37 PTS, 3 REB, 7 AST"
-    },
-    {
-      "name": "Zion Williamson",
-      "team_code": "NO",
-      "pts_heat": 80,
-      "reb_heat": 40,
-      "ast_heat": 40,
+      "name": "Franz Wagner",
+      "team_code": "ORL",
+      "pts_heat": 90,
+      "reb_heat": 60,
+      "ast_heat": 100,
       "tpm_heat": 0,
-      "last_game": "29 PTS, 9 REB, 3 AST"
-    },
-    {
-      "name": "Pascal Siakam",
-      "team_code": "IND",
-      "pts_heat": 80,
-      "reb_heat": 30,
-      "ast_heat": 10,
-      "tpm_heat": 40,
-      "last_game": "22 PTS, 1 REB, 4 AST"
-    },
-    {
-      "name": "Anthony Davis",
-      "team_code": "WSH",
-      "pts_heat": 80,
-      "reb_heat": 90,
-      "ast_heat": 20,
-      "tpm_heat": 0,
-      "last_game": "37 PTS, 16 REB, 4 AST"
+      "last_game": "21 PTS, 5 REB, 7 AST"
     },
     {
       "name": "Julius Randle",
@@ -134,16 +89,70 @@
       "reb_heat": 30,
       "ast_heat": 30,
       "tpm_heat": 30,
-      "last_game": "24 PTS, 8 REB, 4 AST"
+      "last_game": "32 PTS, 6 REB, 4 AST"
+    },
+    {
+      "name": "Jalen Brunson",
+      "team_code": "NY",
+      "pts_heat": 80,
+      "reb_heat": 10,
+      "ast_heat": 90,
+      "tpm_heat": 30,
+      "last_game": "22 PTS, 1 REB, 5 AST"
+    },
+    {
+      "name": "Cooper Flagg",
+      "team_code": "DAL",
+      "pts_heat": 80,
+      "reb_heat": 50,
+      "ast_heat": 80,
+      "tpm_heat": 30,
+      "last_game": "25 PTS, 8 REB, 10 AST"
     },
     {
       "name": "Darius Acuff Jr.",
       "team_code": "SAC",
       "pts_heat": 80,
-      "reb_heat": 0,
+      "reb_heat": 10,
       "ast_heat": 80,
       "tpm_heat": 40,
-      "last_game": "22 PTS, 3 REB, 5 AST"
+      "last_game": "29 PTS, 8 REB, 7 AST"
+    },
+    {
+      "name": "Devin Booker",
+      "team_code": "PHX",
+      "pts_heat": 80,
+      "reb_heat": 0,
+      "ast_heat": 70,
+      "tpm_heat": 20,
+      "last_game": "19 PTS, 3 REB, 7 AST"
+    },
+    {
+      "name": "Alperen Sengun",
+      "team_code": "HOU",
+      "pts_heat": 80,
+      "reb_heat": 90,
+      "ast_heat": 70,
+      "tpm_heat": 10,
+      "last_game": "21 PTS, 10 REB, 11 AST"
+    },
+    {
+      "name": "Pascal Siakam",
+      "team_code": "IND",
+      "pts_heat": 80,
+      "reb_heat": 30,
+      "ast_heat": 10,
+      "tpm_heat": 50,
+      "last_game": "20 PTS, 6 REB, 3 AST"
+    },
+    {
+      "name": "Zion Williamson",
+      "team_code": "NO",
+      "pts_heat": 80,
+      "reb_heat": 40,
+      "ast_heat": 50,
+      "tpm_heat": 0,
+      "last_game": "31 PTS, 5 REB, 6 AST"
     },
     {
       "name": "Cade Cunningham",
@@ -164,13 +173,13 @@
       "last_game": "12 PTS, 8 REB, 4 AST"
     },
     {
-      "name": "Desmond Bane",
-      "team_code": "ORL",
+      "name": "Coby White",
+      "team_code": "CHA",
       "pts_heat": 70,
-      "reb_heat": 10,
-      "ast_heat": 40,
-      "tpm_heat": 90,
-      "last_game": "20 PTS, 3 REB, 3 AST"
+      "reb_heat": 0,
+      "ast_heat": 30,
+      "tpm_heat": 60,
+      "last_game": "21 PTS, 5 REB, 9 AST"
     },
     {
       "name": "Karl-Anthony Towns",
@@ -179,52 +188,34 @@
       "reb_heat": 100,
       "ast_heat": 50,
       "tpm_heat": 30,
-      "last_game": "20 PTS, 13 REB, 2 AST"
+      "last_game": "33 PTS, 10 REB, 6 AST"
     },
     {
-      "name": "Cooper Flagg",
-      "team_code": "DAL",
-      "pts_heat": 70,
-      "reb_heat": 50,
-      "ast_heat": 80,
-      "tpm_heat": 30,
-      "last_game": "38 PTS, 7 REB, 8 AST"
-    },
-    {
-      "name": "Nikola Jokic",
-      "team_code": "DEN",
-      "pts_heat": 70,
-      "reb_heat": 100,
-      "ast_heat": 90,
-      "tpm_heat": 10,
-      "last_game": "30 PTS, 13 REB, 10 AST"
-    },
-    {
-      "name": "Jamal Murray",
-      "team_code": "DEN",
-      "pts_heat": 70,
-      "reb_heat": 20,
-      "ast_heat": 40,
-      "tpm_heat": 30,
-      "last_game": "15 PTS, 3 REB, 6 AST"
-    },
-    {
-      "name": "Alperen Sengun",
-      "team_code": "HOU",
+      "name": "Anthony Davis",
+      "team_code": "WSH",
       "pts_heat": 70,
       "reb_heat": 90,
-      "ast_heat": 70,
-      "tpm_heat": 10,
-      "last_game": "35 PTS, 12 REB, 8 AST"
+      "ast_heat": 30,
+      "tpm_heat": 0,
+      "last_game": "15 PTS, 14 REB, 7 AST"
     },
     {
-      "name": "Coby White",
-      "team_code": "CHA",
-      "pts_heat": 70,
-      "reb_heat": 0,
-      "ast_heat": 20,
+      "name": "Austin Reaves",
+      "team_code": "LAL",
+      "pts_heat": 66,
+      "reb_heat": 33,
+      "ast_heat": 50,
       "tpm_heat": 50,
-      "last_game": "20 PTS, 2 REB, 3 AST"
+      "last_game": "34 PTS, 3 REB, 7 AST"
+    },
+    {
+      "name": "Dylan Harper",
+      "team_code": "SA",
+      "pts_heat": 62,
+      "reb_heat": 12,
+      "ast_heat": 12,
+      "tpm_heat": 12,
+      "last_game": "5 PTS, 1 REB, 0 AST"
     },
     {
       "name": "Joel Embiid",
@@ -236,13 +227,58 @@
       "last_game": "14 PTS, 8 REB, 2 AST"
     },
     {
-      "name": "AJ Dybantsa",
-      "team_code": "WSH",
+      "name": "Stephon Castle",
+      "team_code": "SA",
+      "pts_heat": 60,
+      "reb_heat": 30,
+      "ast_heat": 80,
+      "tpm_heat": 60,
+      "last_game": "20 PTS, 4 REB, 4 AST"
+    },
+    {
+      "name": "Bam Adebayo",
+      "team_code": "MIA",
       "pts_heat": 60,
       "reb_heat": 70,
-      "ast_heat": 30,
-      "tpm_heat": 0,
-      "last_game": "22 PTS, 8 REB, 2 AST"
+      "ast_heat": 40,
+      "tpm_heat": 20,
+      "last_game": "20 PTS, 11 REB, 6 AST"
+    },
+    {
+      "name": "James Harden",
+      "team_code": "CLE",
+      "pts_heat": 60,
+      "reb_heat": 0,
+      "ast_heat": 90,
+      "tpm_heat": 50,
+      "last_game": "20 PTS, 5 REB, 4 AST"
+    },
+    {
+      "name": "Nikola Jokic",
+      "team_code": "DEN",
+      "pts_heat": 60,
+      "reb_heat": 90,
+      "ast_heat": 90,
+      "tpm_heat": 10,
+      "last_game": "18 PTS, 4 REB, 7 AST"
+    },
+    {
+      "name": "Jamal Murray",
+      "team_code": "DEN",
+      "pts_heat": 60,
+      "reb_heat": 10,
+      "ast_heat": 40,
+      "tpm_heat": 30,
+      "last_game": "17 PTS, 2 REB, 7 AST"
+    },
+    {
+      "name": "Kevin Durant",
+      "team_code": "HOU",
+      "pts_heat": 60,
+      "reb_heat": 20,
+      "ast_heat": 20,
+      "tpm_heat": 40,
+      "last_game": "33 PTS, 3 REB, 8 AST"
     },
     {
       "name": "Jalen Johnson",
@@ -254,13 +290,31 @@
       "last_game": "14 PTS, 7 REB, 4 AST"
     },
     {
-      "name": "Stephon Castle",
-      "team_code": "SA",
+      "name": "AJ Dybantsa",
+      "team_code": "WSH",
       "pts_heat": 60,
-      "reb_heat": 30,
-      "ast_heat": 80,
-      "tpm_heat": 60,
-      "last_game": "20 PTS, 4 REB, 4 AST"
+      "reb_heat": 70,
+      "ast_heat": 30,
+      "tpm_heat": 0,
+      "last_game": "16 PTS, 10 REB, 2 AST"
+    },
+    {
+      "name": "Desmond Bane",
+      "team_code": "ORL",
+      "pts_heat": 60,
+      "reb_heat": 10,
+      "ast_heat": 40,
+      "tpm_heat": 90,
+      "last_game": "19 PTS, 2 REB, 2 AST"
+    },
+    {
+      "name": "Tyler Herro",
+      "team_code": "MIL",
+      "pts_heat": 60,
+      "reb_heat": 10,
+      "ast_heat": 60,
+      "tpm_heat": 70,
+      "last_game": "25 PTS, 5 REB, 7 AST"
     },
     {
       "name": "Jaylen Brown",
@@ -272,67 +326,58 @@
       "last_game": "6 PTS, 1 REB, 1 AST"
     },
     {
-      "name": "Bam Adebayo",
-      "team_code": "MIA",
-      "pts_heat": 60,
-      "reb_heat": 60,
-      "ast_heat": 30,
-      "tpm_heat": 10,
-      "last_game": "20 PTS, 1 REB, 1 AST"
+      "name": "Trey Murphy III",
+      "team_code": "NO",
+      "pts_heat": 57,
+      "reb_heat": 14,
+      "ast_heat": 0,
+      "tpm_heat": 71,
+      "last_game": "22 PTS, 5 REB, 2 AST"
     },
     {
-      "name": "James Harden",
-      "team_code": "CLE",
-      "pts_heat": 60,
+      "name": "Damian Lillard",
+      "team_code": "POR",
+      "pts_heat": 57,
       "reb_heat": 0,
-      "ast_heat": 90,
-      "tpm_heat": 60,
-      "last_game": "12 PTS, 5 REB, 5 AST"
+      "ast_heat": 57,
+      "tpm_heat": 57,
+      "last_game": "29 PTS, 3 REB, 7 AST"
     },
     {
-      "name": "Matas Buzelis",
-      "team_code": "CHI",
-      "pts_heat": 60,
-      "reb_heat": 10,
+      "name": "Michael Porter Jr.",
+      "team_code": "BKN",
+      "pts_heat": 50,
+      "reb_heat": 40,
+      "ast_heat": 20,
+      "tpm_heat": 70,
+      "last_game": "21 PTS, 13 REB, 2 AST"
+    },
+    {
+      "name": "Naz Reid",
+      "team_code": "CHA",
+      "pts_heat": 50,
+      "reb_heat": 60,
       "ast_heat": 0,
       "tpm_heat": 50,
-      "last_game": "8 PTS, 4 REB, 3 AST"
+      "last_game": "22 PTS, 8 REB, 2 AST"
     },
     {
-      "name": "Norman Powell",
-      "team_code": "CHI",
-      "pts_heat": 60,
-      "reb_heat": 0,
-      "ast_heat": 40,
-      "tpm_heat": 60,
-      "last_game": "16 PTS, 3 REB, 2 AST"
-    },
-    {
-      "name": "Kevin Durant",
-      "team_code": "HOU",
-      "pts_heat": 60,
-      "reb_heat": 20,
-      "ast_heat": 20,
-      "tpm_heat": 30,
-      "last_game": "15 PTS, 1 REB, 3 AST"
-    },
-    {
-      "name": "Dylan Harper",
-      "team_code": "SA",
-      "pts_heat": 55,
-      "reb_heat": 11,
-      "ast_heat": 22,
-      "tpm_heat": 11,
-      "last_game": "5 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Austin Reaves",
-      "team_code": "LAL",
+      "name": "Dillon Brooks",
+      "team_code": "PHX",
       "pts_heat": 50,
-      "reb_heat": 33,
-      "ast_heat": 50,
-      "tpm_heat": 50,
-      "last_game": "26 PTS, 5 REB, 6 AST"
+      "reb_heat": 0,
+      "ast_heat": 20,
+      "tpm_heat": 40,
+      "last_game": "33 PTS, 3 REB, 2 AST"
+    },
+    {
+      "name": "Amen Thompson",
+      "team_code": "HOU",
+      "pts_heat": 50,
+      "reb_heat": 50,
+      "ast_heat": 30,
+      "tpm_heat": 10,
+      "last_game": "12 PTS, 8 REB, 1 AST"
     },
     {
       "name": "Nickeil Alexander-Walker",
@@ -350,34 +395,16 @@
       "reb_heat": 0,
       "ast_heat": 70,
       "tpm_heat": 40,
-      "last_game": "22 PTS, 5 REB, 7 AST"
+      "last_game": "26 PTS, 4 REB, 13 AST"
     },
     {
-      "name": "Ja Morant",
-      "team_code": "POR",
+      "name": "Matas Buzelis",
+      "team_code": "CHI",
       "pts_heat": 50,
-      "reb_heat": 0,
-      "ast_heat": 25,
-      "tpm_heat": 25,
-      "last_game": "26 PTS, 3 REB, 1 AST"
-    },
-    {
-      "name": "Trey Murphy III",
-      "team_code": "NO",
-      "pts_heat": 50,
-      "reb_heat": 16,
-      "ast_heat": 0,
-      "tpm_heat": 66,
-      "last_game": "12 PTS, 2 REB, 2 AST"
-    },
-    {
-      "name": "Damian Lillard",
-      "team_code": "POR",
-      "pts_heat": 50,
-      "reb_heat": 0,
-      "ast_heat": 50,
-      "tpm_heat": 50,
-      "last_game": "29 PTS, 3 REB, 7 AST"
+      "reb_heat": 10,
+      "ast_heat": 10,
+      "tpm_heat": 40,
+      "last_game": "10 PTS, 2 REB, 5 AST"
     },
     {
       "name": "Tyrese Maxey",
@@ -389,130 +416,49 @@
       "last_game": "19 PTS, 4 REB, 4 AST"
     },
     {
-      "name": "Tyler Herro",
-      "team_code": "MIL",
+      "name": "Norman Powell",
+      "team_code": "CHI",
       "pts_heat": 50,
-      "reb_heat": 10,
-      "ast_heat": 50,
-      "tpm_heat": 60,
-      "last_game": "20 PTS, 4 REB, 3 AST"
-    },
-    {
-      "name": "Michael Porter Jr.",
-      "team_code": "BKN",
-      "pts_heat": 50,
-      "reb_heat": 30,
-      "ast_heat": 20,
-      "tpm_heat": 60,
-      "last_game": "21 PTS, 6 REB, 1 AST"
+      "reb_heat": 0,
+      "ast_heat": 33,
+      "tpm_heat": 50,
+      "last_game": "14 PTS, 1 REB, 2 AST"
     },
     {
       "name": "RJ Barrett",
       "team_code": "TOR",
       "pts_heat": 50,
-      "reb_heat": 50,
-      "ast_heat": 100,
+      "reb_heat": 25,
+      "ast_heat": 75,
       "tpm_heat": 25,
-      "last_game": "22 PTS, 5 REB, 5 AST"
-    },
-    {
-      "name": "Amen Thompson",
-      "team_code": "HOU",
-      "pts_heat": 50,
-      "reb_heat": 50,
-      "ast_heat": 30,
-      "tpm_heat": 10,
-      "last_game": "11 PTS, 7 REB, 4 AST"
+      "last_game": "17 PTS, 3 REB, 3 AST"
     },
     {
       "name": "Brandon Miller",
       "team_code": "CHA",
-      "pts_heat": 44,
-      "reb_heat": 11,
-      "ast_heat": 22,
-      "tpm_heat": 44,
-      "last_game": "18 PTS, 4 REB, 2 AST"
-    },
-    {
-      "name": "Kyshawn George",
-      "team_code": "WSH",
-      "pts_heat": 40,
-      "reb_heat": 20,
-      "ast_heat": 40,
-      "tpm_heat": 50,
-      "last_game": "19 PTS, 3 REB, 5 AST"
-    },
-    {
-      "name": "Darryn Peterson",
-      "team_code": "UTAH",
       "pts_heat": 40,
       "reb_heat": 10,
-      "ast_heat": 40,
-      "tpm_heat": 0,
-      "last_game": "21 PTS, 1 REB, 6 AST"
-    },
-    {
-      "name": "Dillon Brooks",
-      "team_code": "PHX",
-      "pts_heat": 40,
-      "reb_heat": 0,
       "ast_heat": 20,
-      "tpm_heat": 40,
-      "last_game": "32 PTS, 2 REB, 0 AST"
+      "tpm_heat": 50,
+      "last_game": "11 PTS, 5 REB, 3 AST"
     },
     {
-      "name": "Jeremiah Fears",
-      "team_code": "NO",
-      "pts_heat": 40,
-      "reb_heat": 30,
-      "ast_heat": 60,
-      "tpm_heat": 10,
-      "last_game": "14 PTS, 4 REB, 3 AST"
-    },
-    {
-      "name": "Saddiq Bey",
-      "team_code": "NO",
-      "pts_heat": 40,
-      "reb_heat": 20,
-      "ast_heat": 20,
-      "tpm_heat": 30,
-      "last_game": "7 PTS, 3 REB, 4 AST"
-    },
-    {
-      "name": "Jordan Poole",
-      "team_code": "NO",
-      "pts_heat": 40,
-      "reb_heat": 0,
-      "ast_heat": 20,
-      "tpm_heat": 60,
-      "last_game": "13 PTS, 1 REB, 3 AST"
-    },
-    {
-      "name": "Brayden Burries",
-      "team_code": "MIL",
+      "name": "Jaden McDaniels",
+      "team_code": "MIN",
       "pts_heat": 40,
       "reb_heat": 50,
-      "ast_heat": 20,
-      "tpm_heat": 10,
-      "last_game": "7 PTS, 3 REB, 5 AST"
+      "ast_heat": 40,
+      "tpm_heat": 40,
+      "last_game": "7 PTS, 5 REB, 7 AST"
     },
     {
-      "name": "Brook Lopez",
-      "team_code": "LAC",
-      "pts_heat": 40,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "1 PTS, 7 REB, 1 AST"
-    },
-    {
-      "name": "Darius Garland",
-      "team_code": "LAC",
+      "name": "Ayo Dosunmu",
+      "team_code": "MIN",
       "pts_heat": 40,
       "reb_heat": 0,
-      "ast_heat": 80,
+      "ast_heat": 30,
       "tpm_heat": 40,
-      "last_game": "16 PTS, 1 REB, 7 AST"
+      "last_game": "21 PTS, 5 REB, 2 AST"
     },
     {
       "name": "De'Andre Hunter",
@@ -520,35 +466,53 @@
       "pts_heat": 40,
       "reb_heat": 30,
       "ast_heat": 10,
-      "tpm_heat": 30,
-      "last_game": "26 PTS, 10 REB, 4 AST"
-    },
-    {
-      "name": "Jaden McDaniels",
-      "team_code": "MIN",
-      "pts_heat": 40,
-      "reb_heat": 50,
-      "ast_heat": 30,
       "tpm_heat": 40,
-      "last_game": "11 PTS, 12 REB, 7 AST"
+      "last_game": "25 PTS, 4 REB, 1 AST"
     },
     {
-      "name": "Ayo Dosunmu",
-      "team_code": "MIN",
+      "name": "Ja Morant",
+      "team_code": "POR",
       "pts_heat": 40,
       "reb_heat": 0,
-      "ast_heat": 40,
-      "tpm_heat": 50,
-      "last_game": "10 PTS, 2 REB, 3 AST"
+      "ast_heat": 20,
+      "tpm_heat": 20,
+      "last_game": "12 PTS, 3 REB, 0 AST"
     },
     {
-      "name": "Naz Reid",
-      "team_code": "CHA",
+      "name": "Yaxel Lendeborg",
+      "team_code": "GS",
       "pts_heat": 40,
-      "reb_heat": 60,
-      "ast_heat": 0,
-      "tpm_heat": 40,
-      "last_game": "24 PTS, 14 REB, 1 AST"
+      "reb_heat": 90,
+      "ast_heat": 30,
+      "tpm_heat": 20,
+      "last_game": "25 PTS, 9 REB, 8 AST"
+    },
+    {
+      "name": "Darryn Peterson",
+      "team_code": "UTAH",
+      "pts_heat": 40,
+      "reb_heat": 10,
+      "ast_heat": 50,
+      "tpm_heat": 0,
+      "last_game": "6 PTS, 5 REB, 5 AST"
+    },
+    {
+      "name": "Kyshawn George",
+      "team_code": "WSH",
+      "pts_heat": 40,
+      "reb_heat": 30,
+      "ast_heat": 40,
+      "tpm_heat": 60,
+      "last_game": "17 PTS, 8 REB, 2 AST"
+    },
+    {
+      "name": "Darius Garland",
+      "team_code": "LAC",
+      "pts_heat": 40,
+      "reb_heat": 0,
+      "ast_heat": 80,
+      "tpm_heat": 50,
+      "last_game": "22 PTS, 1 REB, 7 AST"
     },
     {
       "name": "Isaiah Joe",
@@ -557,25 +521,79 @@
       "reb_heat": 10,
       "ast_heat": 20,
       "tpm_heat": 80,
-      "last_game": "12 PTS, 6 REB, 8 AST"
+      "last_game": "12 PTS, 5 REB, 8 AST"
     },
     {
-      "name": "Quentin Grimes",
-      "team_code": "LAL",
-      "pts_heat": 30,
-      "reb_heat": 10,
-      "ast_heat": 20,
-      "tpm_heat": 30,
-      "last_game": "14 PTS, 1 REB, 2 AST"
+      "name": "Jeremiah Fears",
+      "team_code": "NO",
+      "pts_heat": 40,
+      "reb_heat": 20,
+      "ast_heat": 50,
+      "tpm_heat": 10,
+      "last_game": "4 PTS, 2 REB, 2 AST"
+    },
+    {
+      "name": "Jordan Poole",
+      "team_code": "NO",
+      "pts_heat": 40,
+      "reb_heat": 0,
+      "ast_heat": 10,
+      "tpm_heat": 60,
+      "last_game": "8 PTS, 3 REB, 3 AST"
     },
     {
       "name": "Jared McCain",
       "team_code": "OKC",
-      "pts_heat": 30,
+      "pts_heat": 40,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 30,
-      "last_game": "21 PTS, 3 REB, 3 AST"
+      "last_game": "20 PTS, 1 REB, 1 AST"
+    },
+    {
+      "name": "Tyrese Haliburton",
+      "team_code": "IND",
+      "pts_heat": 33,
+      "reb_heat": 0,
+      "ast_heat": 66,
+      "tpm_heat": 33,
+      "last_game": "14 PTS, 2 REB, 8 AST"
+    },
+    {
+      "name": "Kevin Porter Jr.",
+      "team_code": "ORL",
+      "pts_heat": 33,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 33,
+      "last_game": "24 PTS, 5 REB, 3 AST"
+    },
+    {
+      "name": "Danny Wolf",
+      "team_code": "BKN",
+      "pts_heat": 30,
+      "reb_heat": 30,
+      "ast_heat": 10,
+      "tpm_heat": 40,
+      "last_game": "21 PTS, 12 REB, 5 AST"
+    },
+    {
+      "name": "Mikel Brown Jr.",
+      "team_code": "BKN",
+      "pts_heat": 30,
+      "reb_heat": 0,
+      "ast_heat": 40,
+      "tpm_heat": 50,
+      "last_game": "29 PTS, 1 REB, 5 AST"
+    },
+    {
+      "name": "Jonathan Kuminga",
+      "team_code": "MIN",
+      "pts_heat": 30,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "9 PTS, 4 REB, 2 AST"
     },
     {
       "name": "Julian Champagnie",
@@ -585,78 +603,6 @@
       "ast_heat": 0,
       "tpm_heat": 40,
       "last_game": "6 PTS, 7 REB, 2 AST"
-    },
-    {
-      "name": "Jrue Holiday",
-      "team_code": "POR",
-      "pts_heat": 30,
-      "reb_heat": 10,
-      "ast_heat": 70,
-      "tpm_heat": 30,
-      "last_game": "12 PTS, 5 REB, 3 AST"
-    },
-    {
-      "name": "Scoot Henderson",
-      "team_code": "POR",
-      "pts_heat": 30,
-      "reb_heat": 10,
-      "ast_heat": 10,
-      "tpm_heat": 40,
-      "last_game": "15 PTS, 3 REB, 3 AST"
-    },
-    {
-      "name": "Yaxel Lendeborg",
-      "team_code": "GS",
-      "pts_heat": 30,
-      "reb_heat": 90,
-      "ast_heat": 20,
-      "tpm_heat": 20,
-      "last_game": "8 PTS, 9 REB, 4 AST"
-    },
-    {
-      "name": "Domantas Sabonis",
-      "team_code": "SAC",
-      "pts_heat": 30,
-      "reb_heat": 100,
-      "ast_heat": 40,
-      "tpm_heat": 0,
-      "last_game": "8 PTS, 13 REB, 4 AST"
-    },
-    {
-      "name": "Immanuel Quickley",
-      "team_code": "TOR",
-      "pts_heat": 30,
-      "reb_heat": 10,
-      "ast_heat": 100,
-      "tpm_heat": 70,
-      "last_game": "8 PTS, 4 REB, 10 AST"
-    },
-    {
-      "name": "Daniss Jenkins",
-      "team_code": "DET",
-      "pts_heat": 30,
-      "reb_heat": 0,
-      "ast_heat": 30,
-      "tpm_heat": 40,
-      "last_game": "20 PTS, 1 REB, 6 AST"
-    },
-    {
-      "name": "Jalen Smith",
-      "team_code": "CHI",
-      "pts_heat": 30,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 40,
-      "last_game": "2 PTS, 5 REB, 1 AST"
-    },
-    {
-      "name": "Jonathan Kuminga",
-      "team_code": "MIN",
-      "pts_heat": 30,
-      "reb_heat": 30,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "21 PTS, 5 REB, 3 AST"
     },
     {
       "name": "Cedric Coward",
@@ -677,6 +623,33 @@
       "last_game": "15 PTS, 6 REB, 6 AST"
     },
     {
+      "name": "Domantas Sabonis",
+      "team_code": "SAC",
+      "pts_heat": 30,
+      "reb_heat": 100,
+      "ast_heat": 40,
+      "tpm_heat": 0,
+      "last_game": "5 PTS, 13 REB, 1 AST"
+    },
+    {
+      "name": "Scoot Henderson",
+      "team_code": "POR",
+      "pts_heat": 30,
+      "reb_heat": 10,
+      "ast_heat": 10,
+      "tpm_heat": 40,
+      "last_game": "9 PTS, 3 REB, 3 AST"
+    },
+    {
+      "name": "Brandin Podziemski",
+      "team_code": "GS",
+      "pts_heat": 30,
+      "reb_heat": 30,
+      "ast_heat": 30,
+      "tpm_heat": 80,
+      "last_game": "23 PTS, 7 REB, 7 AST"
+    },
+    {
       "name": "Paul George",
       "team_code": "BOS",
       "pts_heat": 30,
@@ -686,22 +659,94 @@
       "last_game": "9 PTS, 5 REB, 3 AST"
     },
     {
+      "name": "Quentin Grimes",
+      "team_code": "LAL",
+      "pts_heat": 30,
+      "reb_heat": 10,
+      "ast_heat": 20,
+      "tpm_heat": 20,
+      "last_game": "24 PTS, 2 REB, 3 AST"
+    },
+    {
+      "name": "Brayden Burries",
+      "team_code": "MIL",
+      "pts_heat": 30,
+      "reb_heat": 50,
+      "ast_heat": 20,
+      "tpm_heat": 0,
+      "last_game": "13 PTS, 8 REB, 2 AST"
+    },
+    {
+      "name": "Brook Lopez",
+      "team_code": "LAC",
+      "pts_heat": 30,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "7 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Daniss Jenkins",
+      "team_code": "DET",
+      "pts_heat": 30,
+      "reb_heat": 0,
+      "ast_heat": 30,
+      "tpm_heat": 40,
+      "last_game": "20 PTS, 1 REB, 6 AST"
+    },
+    {
+      "name": "Saddiq Bey",
+      "team_code": "NO",
+      "pts_heat": 30,
+      "reb_heat": 20,
+      "ast_heat": 20,
+      "tpm_heat": 30,
+      "last_game": "11 PTS, 5 REB, 2 AST"
+    },
+    {
+      "name": "Ajay Mitchell",
+      "team_code": "OKC",
+      "pts_heat": 30,
+      "reb_heat": 0,
+      "ast_heat": 40,
+      "tpm_heat": 0,
+      "last_game": "25 PTS, 3 REB, 4 AST"
+    },
+    {
+      "name": "Jrue Holiday",
+      "team_code": "POR",
+      "pts_heat": 30,
+      "reb_heat": 10,
+      "ast_heat": 70,
+      "tpm_heat": 30,
+      "last_game": "12 PTS, 5 REB, 3 AST"
+    },
+    {
       "name": "OG Anunoby",
       "team_code": "NY",
-      "pts_heat": 25,
-      "reb_heat": 37,
-      "ast_heat": 12,
-      "tpm_heat": 12,
+      "pts_heat": 28,
+      "reb_heat": 42,
+      "ast_heat": 14,
+      "tpm_heat": 14,
       "last_game": "20 PTS, 12 REB, 7 AST"
     },
     {
       "name": "Kasparas Jakucionis",
       "team_code": "MIL",
+      "pts_heat": 28,
+      "reb_heat": 0,
+      "ast_heat": 28,
+      "tpm_heat": 42,
+      "last_game": "9 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Jerami Grant",
+      "team_code": "MEM",
       "pts_heat": 25,
       "reb_heat": 0,
-      "ast_heat": 25,
-      "tpm_heat": 37,
-      "last_game": "9 PTS, 1 REB, 0 AST"
+      "ast_heat": 0,
+      "tpm_heat": 25,
+      "last_game": "3 PTS, 0 REB, 0 AST"
     },
     {
       "name": "Nolan Traore",
@@ -713,112 +758,40 @@
       "last_game": "4 PTS, 0 REB, 2 AST"
     },
     {
-      "name": "Kyrie Irving",
-      "team_code": "DAL",
-      "pts_heat": 22,
-      "reb_heat": 0,
-      "ast_heat": 66,
-      "tpm_heat": 33,
-      "last_game": "16 PTS, 4 REB, 8 AST"
-    },
-    {
-      "name": "Ajay Mitchell",
-      "team_code": "OKC",
-      "pts_heat": 20,
-      "reb_heat": 0,
-      "ast_heat": 50,
-      "tpm_heat": 0,
-      "last_game": "17 PTS, 2 REB, 6 AST"
-    },
-    {
-      "name": "Tristan da Silva",
-      "team_code": "ORL",
+      "name": "Mikal Bridges",
+      "team_code": "NY",
       "pts_heat": 20,
       "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 70,
-      "last_game": "14 PTS, 3 REB, 1 AST"
-    },
-    {
-      "name": "Ace Bailey",
-      "team_code": "UTAH",
-      "pts_heat": 20,
-      "reb_heat": 30,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "23 PTS, 5 REB, 2 AST"
-    },
-    {
-      "name": "Toumani Camara",
-      "team_code": "POR",
-      "pts_heat": 20,
-      "reb_heat": 30,
-      "ast_heat": 0,
-      "tpm_heat": 40,
-      "last_game": "5 PTS, 6 REB, 3 AST"
-    },
-    {
-      "name": "VJ Edgecombe",
-      "team_code": "PHI",
-      "pts_heat": 20,
-      "reb_heat": 20,
-      "ast_heat": 80,
-      "tpm_heat": 20,
-      "last_game": "7 PTS, 3 REB, 3 AST"
-    },
-    {
-      "name": "Kyle Kuzma",
-      "team_code": "MIL",
-      "pts_heat": 20,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 40,
-      "last_game": "4 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Jaime Jaquez Jr.",
-      "team_code": "MIL",
-      "pts_heat": 20,
-      "reb_heat": 20,
-      "ast_heat": 10,
+      "ast_heat": 30,
       "tpm_heat": 10,
-      "last_game": "19 PTS, 8 REB, 3 AST"
+      "last_game": "20 PTS, 4 REB, 2 AST"
     },
     {
-      "name": "Kel'el Ware",
-      "team_code": "MIL",
-      "pts_heat": 20,
-      "reb_heat": 70,
-      "ast_heat": 10,
-      "tpm_heat": 0,
-      "last_game": "8 PTS, 9 REB, 1 AST"
-    },
-    {
-      "name": "Ryan Rollins",
-      "team_code": "MIL",
-      "pts_heat": 20,
-      "reb_heat": 20,
-      "ast_heat": 60,
-      "tpm_heat": 30,
-      "last_game": "12 PTS, 5 REB, 5 AST"
-    },
-    {
-      "name": "Brandin Podziemski",
-      "team_code": "GS",
-      "pts_heat": 20,
-      "reb_heat": 20,
-      "ast_heat": 20,
-      "tpm_heat": 70,
-      "last_game": "12 PTS, 9 REB, 1 AST"
-    },
-    {
-      "name": "Klay Thompson",
-      "team_code": "MIA",
+      "name": "Bones Hyland",
+      "team_code": "MIN",
       "pts_heat": 20,
       "reb_heat": 0,
-      "ast_heat": 10,
+      "ast_heat": 20,
       "tpm_heat": 70,
-      "last_game": "6 PTS, 1 REB, 4 AST"
+      "last_game": "21 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Daniel Gafford",
+      "team_code": "DAL",
+      "pts_heat": 20,
+      "reb_heat": 50,
+      "ast_heat": 10,
+      "tpm_heat": 10,
+      "last_game": "22 PTS, 9 REB, 1 AST"
+    },
+    {
+      "name": "Kyrie Irving",
+      "team_code": "DAL",
+      "pts_heat": 20,
+      "reb_heat": 0,
+      "ast_heat": 70,
+      "tpm_heat": 30,
+      "last_game": "18 PTS, 4 REB, 6 AST"
     },
     {
       "name": "Davion Mitchell",
@@ -826,89 +799,26 @@
       "pts_heat": 20,
       "reb_heat": 0,
       "ast_heat": 90,
-      "tpm_heat": 40,
-      "last_game": "11 PTS, 2 REB, 8 AST"
+      "tpm_heat": 30,
+      "last_game": "7 PTS, 3 REB, 5 AST"
     },
     {
       "name": "Jarrett Allen",
       "team_code": "CLE",
       "pts_heat": 20,
-      "reb_heat": 80,
+      "reb_heat": 70,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "14 PTS, 9 REB, 4 AST"
+      "last_game": "7 PTS, 4 REB, 1 AST"
     },
     {
-      "name": "Anthony Black",
-      "team_code": "ORL",
-      "pts_heat": 20,
-      "reb_heat": 40,
-      "ast_heat": 70,
-      "tpm_heat": 20,
-      "last_game": "8 PTS, 8 REB, 3 AST"
-    },
-    {
-      "name": "Danny Wolf",
-      "team_code": "BKN",
+      "name": "Toumani Camara",
+      "team_code": "POR",
       "pts_heat": 20,
       "reb_heat": 20,
       "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "22 PTS, 10 REB, 4 AST"
-    },
-    {
-      "name": "Mikel Brown Jr.",
-      "team_code": "BKN",
-      "pts_heat": 20,
-      "reb_heat": 0,
-      "ast_heat": 40,
-      "tpm_heat": 40,
-      "last_game": "12 PTS, 1 REB, 3 AST"
-    },
-    {
-      "name": "Christian Braun",
-      "team_code": "DEN",
-      "pts_heat": 20,
-      "reb_heat": 30,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "7 PTS, 2 REB, 2 AST"
-    },
-    {
-      "name": "Allen Graves",
-      "team_code": "TOR",
-      "pts_heat": 20,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "0 PTS, 4 REB, 0 AST"
-    },
-    {
-      "name": "John Collins",
-      "team_code": "DET",
-      "pts_heat": 20,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 40,
-      "last_game": "18 PTS, 4 REB, 1 AST"
-    },
-    {
-      "name": "Jabari Smith Jr.",
-      "team_code": "HOU",
-      "pts_heat": 20,
-      "reb_heat": 20,
-      "ast_heat": 10,
-      "tpm_heat": 30,
-      "last_game": "20 PTS, 6 REB, 3 AST"
-    },
-    {
-      "name": "Ty Jerome",
-      "team_code": "MEM",
-      "pts_heat": 20,
-      "reb_heat": 0,
-      "ast_heat": 40,
-      "tpm_heat": 20,
-      "last_game": "15 PTS, 3 REB, 3 AST"
+      "tpm_heat": 50,
+      "last_game": "17 PTS, 4 REB, 3 AST"
     },
     {
       "name": "Payton Pritchard",
@@ -920,49 +830,157 @@
       "last_game": "20 PTS, 2 REB, 5 AST"
     },
     {
-      "name": "Jerami Grant",
-      "team_code": "MEM",
+      "name": "Allen Graves",
+      "team_code": "TOR",
       "pts_heat": 20,
-      "reb_heat": 0,
+      "reb_heat": 40,
       "ast_heat": 0,
       "tpm_heat": 20,
-      "last_game": "3 PTS, 0 REB, 0 AST"
+      "last_game": "2 PTS, 3 REB, 1 AST"
     },
     {
-      "name": "Bryce McGowens",
-      "team_code": "NO",
-      "pts_heat": 16,
-      "reb_heat": 0,
+      "name": "Immanuel Quickley",
+      "team_code": "TOR",
+      "pts_heat": 20,
+      "reb_heat": 20,
+      "ast_heat": 100,
+      "tpm_heat": 70,
+      "last_game": "16 PTS, 7 REB, 11 AST"
+    },
+    {
+      "name": "Christian Braun",
+      "team_code": "DEN",
+      "pts_heat": 20,
+      "reb_heat": 20,
       "ast_heat": 0,
-      "tpm_heat": 33,
-      "last_game": "10 PTS, 1 REB, 0 AST"
+      "tpm_heat": 30,
+      "last_game": "10 PTS, 4 REB, 4 AST"
     },
     {
-      "name": "Brandon Ingram",
-      "team_code": "LAC",
-      "pts_heat": 16,
-      "reb_heat": 33,
-      "ast_heat": 16,
-      "tpm_heat": 16,
-      "last_game": "35 PTS, 4 REB, 4 AST"
+      "name": "Jabari Smith Jr.",
+      "team_code": "HOU",
+      "pts_heat": 20,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 40,
+      "last_game": "17 PTS, 5 REB, 1 AST"
+    },
+    {
+      "name": "Ace Bailey",
+      "team_code": "UTAH",
+      "pts_heat": 20,
+      "reb_heat": 30,
+      "ast_heat": 0,
+      "tpm_heat": 30,
+      "last_game": "14 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Trae Young",
+      "team_code": "WSH",
+      "pts_heat": 20,
+      "reb_heat": 0,
+      "ast_heat": 100,
+      "tpm_heat": 60,
+      "last_game": "26 PTS, 5 REB, 12 AST"
+    },
+    {
+      "name": "VJ Edgecombe",
+      "team_code": "PHI",
+      "pts_heat": 20,
+      "reb_heat": 20,
+      "ast_heat": 80,
+      "tpm_heat": 20,
+      "last_game": "7 PTS, 3 REB, 3 AST"
+    },
+    {
+      "name": "Tristan da Silva",
+      "team_code": "ORL",
+      "pts_heat": 20,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 70,
+      "last_game": "5 PTS, 1 REB, 0 AST"
     },
     {
       "name": "Cameron Boozer",
       "team_code": "MEM",
-      "pts_heat": 16,
-      "reb_heat": 83,
-      "ast_heat": 83,
-      "tpm_heat": 16,
+      "pts_heat": 20,
+      "reb_heat": 80,
+      "ast_heat": 80,
+      "tpm_heat": 20,
       "last_game": "16 PTS, 6 REB, 5 AST"
     },
     {
-      "name": "Aday Mara",
-      "team_code": "OKC",
-      "pts_heat": 14,
-      "reb_heat": 57,
-      "ast_heat": 14,
+      "name": "Kyle Kuzma",
+      "team_code": "MIL",
+      "pts_heat": 20,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 40,
+      "last_game": "10 PTS, 2 REB, 2 AST"
+    },
+    {
+      "name": "Jaime Jaquez Jr.",
+      "team_code": "MIL",
+      "pts_heat": 20,
+      "reb_heat": 30,
+      "ast_heat": 20,
       "tpm_heat": 0,
-      "last_game": "14 PTS, 14 REB, 1 AST"
+      "last_game": "20 PTS, 7 REB, 5 AST"
+    },
+    {
+      "name": "Kel'el Ware",
+      "team_code": "MIL",
+      "pts_heat": 20,
+      "reb_heat": 80,
+      "ast_heat": 10,
+      "tpm_heat": 10,
+      "last_game": "9 PTS, 10 REB, 1 AST"
+    },
+    {
+      "name": "Ryan Rollins",
+      "team_code": "MIL",
+      "pts_heat": 20,
+      "reb_heat": 10,
+      "ast_heat": 60,
+      "tpm_heat": 30,
+      "last_game": "4 PTS, 1 REB, 2 AST"
+    },
+    {
+      "name": "John Collins",
+      "team_code": "DET",
+      "pts_heat": 20,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 40,
+      "last_game": "18 PTS, 4 REB, 1 AST"
+    },
+    {
+      "name": "Bryce McGowens",
+      "team_code": "NO",
+      "pts_heat": 20,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 40,
+      "last_game": "10 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Bennett Stirtz",
+      "team_code": "OKC",
+      "pts_heat": 20,
+      "reb_heat": 10,
+      "ast_heat": 10,
+      "tpm_heat": 50,
+      "last_game": "20 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Jalen Smith",
+      "team_code": "CHI",
+      "pts_heat": 20,
+      "reb_heat": 50,
+      "ast_heat": 0,
+      "tpm_heat": 40,
+      "last_game": "14 PTS, 9 REB, 1 AST"
     },
     {
       "name": "LJ Cryer",
@@ -970,26 +988,26 @@
       "pts_heat": 14,
       "reb_heat": 0,
       "ast_heat": 14,
-      "tpm_heat": 42,
-      "last_game": "2 PTS, 0 REB, 0 AST"
+      "tpm_heat": 28,
+      "last_game": "6 PTS, 0 REB, 0 AST"
     },
     {
-      "name": "Pelle Larsson",
-      "team_code": "MIA",
-      "pts_heat": 12,
-      "reb_heat": 0,
-      "ast_heat": 25,
-      "tpm_heat": 12,
-      "last_game": "14 PTS, 6 REB, 2 AST"
+      "name": "Brandon Ingram",
+      "team_code": "LAC",
+      "pts_heat": 14,
+      "reb_heat": 28,
+      "ast_heat": 28,
+      "tpm_heat": 14,
+      "last_game": "18 PTS, 4 REB, 8 AST"
     },
     {
-      "name": "Sam Merrill",
-      "team_code": "CLE",
-      "pts_heat": 12,
-      "reb_heat": 0,
-      "ast_heat": 12,
-      "tpm_heat": 12,
-      "last_game": "5 PTS, 0 REB, 5 AST"
+      "name": "Aday Mara",
+      "team_code": "OKC",
+      "pts_heat": 14,
+      "reb_heat": 71,
+      "ast_heat": 14,
+      "tpm_heat": 0,
+      "last_game": "10 PTS, 12 REB, 2 AST"
     },
     {
       "name": "LaMelo Ball",
@@ -1001,6 +1019,15 @@
       "last_game": "19 PTS, 7 REB, 8 AST"
     },
     {
+      "name": "Svi Mykhailiuk",
+      "team_code": "UTAH",
+      "pts_heat": 12,
+      "reb_heat": 25,
+      "ast_heat": 25,
+      "tpm_heat": 50,
+      "last_game": "18 PTS, 2 REB, 0 AST"
+    },
+    {
       "name": "Myles Turner",
       "team_code": "MIL",
       "pts_heat": 12,
@@ -1010,283 +1037,49 @@
       "last_game": "8 PTS, 3 REB, 1 AST"
     },
     {
-      "name": "P.J. Washington",
-      "team_code": "DAL",
+      "name": "Zach Edey",
+      "team_code": "MEM",
       "pts_heat": 11,
-      "reb_heat": 33,
+      "reb_heat": 44,
       "ast_heat": 0,
-      "tpm_heat": 33,
-      "last_game": "18 PTS, 8 REB, 2 AST"
-    },
-    {
-      "name": "Kyle Filipowski",
-      "team_code": "UTAH",
-      "pts_heat": 11,
-      "reb_heat": 33,
-      "ast_heat": 11,
       "tpm_heat": 0,
-      "last_game": "10 PTS, 7 REB, 0 AST"
+      "last_game": "5 PTS, 11 REB, 1 AST"
     },
     {
-      "name": "Svi Mykhailiuk",
-      "team_code": "UTAH",
+      "name": "Pelle Larsson",
+      "team_code": "MIA",
       "pts_heat": 11,
-      "reb_heat": 22,
+      "reb_heat": 0,
       "ast_heat": 22,
-      "tpm_heat": 44,
-      "last_game": "18 PTS, 2 REB, 0 AST"
+      "tpm_heat": 11,
+      "last_game": "10 PTS, 1 REB, 1 AST"
     },
     {
-      "name": "Moussa Diabate",
-      "team_code": "CHA",
+      "name": "Sam Merrill",
+      "team_code": "CLE",
       "pts_heat": 11,
-      "reb_heat": 100,
+      "reb_heat": 0,
       "ast_heat": 11,
-      "tpm_heat": 0,
-      "last_game": "19 PTS, 11 REB, 2 AST"
+      "tpm_heat": 11,
+      "last_game": "4 PTS, 1 REB, 1 AST"
     },
     {
-      "name": "Ziaire Williams",
-      "team_code": "LAL",
-      "pts_heat": 10,
+      "name": "Ty Jerome",
+      "team_code": "MEM",
+      "pts_heat": 11,
       "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "17 PTS, 3 REB, 2 AST"
-    },
-    {
-      "name": "Kenrich Williams",
-      "team_code": "OKC",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 40,
-      "last_game": "9 PTS, 6 REB, 1 AST"
-    },
-    {
-      "name": "Bennett Stirtz",
-      "team_code": "OKC",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 10,
-      "tpm_heat": 40,
-      "last_game": "12 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Alex Sarr",
-      "team_code": "WSH",
-      "pts_heat": 10,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "2 PTS, 5 REB, 2 AST"
-    },
-    {
-      "name": "Trae Young",
-      "team_code": "WSH",
-      "pts_heat": 10,
-      "reb_heat": 0,
-      "ast_heat": 100,
-      "tpm_heat": 50,
-      "last_game": "15 PTS, 2 REB, 12 AST"
-    },
-    {
-      "name": "Tre Johnson",
-      "team_code": "WSH",
-      "pts_heat": 10,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Onyeka Okongwu",
-      "team_code": "ATL",
-      "pts_heat": 10,
-      "reb_heat": 80,
-      "ast_heat": 20,
-      "tpm_heat": 30,
-      "last_game": "19 PTS, 14 REB, 8 AST"
-    },
-    {
-      "name": "Mikal Bridges",
-      "team_code": "NY",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 30,
-      "tpm_heat": 10,
-      "last_game": "11 PTS, 2 REB, 8 AST"
-    },
-    {
-      "name": "Landry Shamet",
-      "team_code": "NY",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 10,
-      "tpm_heat": 40,
-      "last_game": "15 PTS, 2 REB, 2 AST"
-    },
-    {
-      "name": "Jose Alvarado",
-      "team_code": "NY",
-      "pts_heat": 10,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Daniel Gafford",
-      "team_code": "DAL",
-      "pts_heat": 10,
-      "reb_heat": 40,
-      "ast_heat": 10,
-      "tpm_heat": 10,
-      "last_game": "32 PTS, 11 REB, 5 AST"
-    },
-    {
-      "name": "Brice Sensabaugh",
-      "team_code": "UTAH",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 20,
-      "tpm_heat": 40,
-      "last_game": "19 PTS, 4 REB, 0 AST"
-    },
-    {
-      "name": "Donovan Clingan",
-      "team_code": "POR",
-      "pts_heat": 10,
-      "reb_heat": 90,
-      "ast_heat": 20,
-      "tpm_heat": 10,
-      "last_game": "12 PTS, 6 REB, 2 AST"
-    },
-    {
-      "name": "Jalen Green",
-      "team_code": "PHX",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 30,
-      "tpm_heat": 20,
-      "last_game": "13 PTS, 5 REB, 5 AST"
-    },
-    {
-      "name": "Derik Queen",
-      "team_code": "NO",
-      "pts_heat": 10,
-      "reb_heat": 70,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "7 PTS, 4 REB, 2 AST"
+      "ast_heat": 33,
+      "tpm_heat": 22,
+      "last_game": "15 PTS, 3 REB, 3 AST"
     },
     {
       "name": "Mo Bamba",
       "team_code": "UTAH",
-      "pts_heat": 10,
-      "reb_heat": 50,
+      "pts_heat": 11,
+      "reb_heat": 55,
       "ast_heat": 0,
-      "tpm_heat": 10,
+      "tpm_heat": 11,
       "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "De'Anthony Melton",
-      "team_code": "GS",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 40,
-      "tpm_heat": 20,
-      "last_game": "6 PTS, 5 REB, 3 AST"
-    },
-    {
-      "name": "Will Richard",
-      "team_code": "GS",
-      "pts_heat": 10,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 3 AST"
-    },
-    {
-      "name": "Gui Santos",
-      "team_code": "GS",
-      "pts_heat": 10,
-      "reb_heat": 20,
-      "ast_heat": 10,
-      "tpm_heat": 10,
-      "last_game": "13 PTS, 8 REB, 1 AST"
-    },
-    {
-      "name": "Mario Hezonja",
-      "team_code": "CLE",
-      "pts_heat": 10,
-      "reb_heat": 30,
-      "ast_heat": 10,
-      "tpm_heat": 0,
-      "last_game": "7 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Tyrese Proctor",
-      "team_code": "CLE",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 10,
-      "tpm_heat": 10,
-      "last_game": "8 PTS, 2 REB, 1 AST"
-    },
-    {
-      "name": "Meleek Thomas",
-      "team_code": "CLE",
-      "pts_heat": 10,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 40,
-      "last_game": "5 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Ivica Zubac",
-      "team_code": "IND",
-      "pts_heat": 10,
-      "reb_heat": 70,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "16 PTS, 12 REB, 4 AST"
-    },
-    {
-      "name": "Kelly Oubre Jr.",
-      "team_code": "IND",
-      "pts_heat": 10,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 40,
-      "last_game": "16 PTS, 5 REB, 1 AST"
-    },
-    {
-      "name": "Derrick Jones Jr.",
-      "team_code": "LAC",
-      "pts_heat": 10,
-      "reb_heat": 30,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "9 PTS, 5 REB, 1 AST"
-    },
-    {
-      "name": "Rui Hachimura",
-      "team_code": "LAC",
-      "pts_heat": 10,
-      "reb_heat": 50,
-      "ast_heat": 10,
-      "tpm_heat": 50,
-      "last_game": "7 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Keaton Wagler",
-      "team_code": "LAC",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "9 PTS, 1 REB, 1 AST"
     },
     {
       "name": "Egor Demin",
@@ -1295,79 +1088,34 @@
       "reb_heat": 0,
       "ast_heat": 10,
       "tpm_heat": 20,
-      "last_game": "6 PTS, 3 REB, 3 AST"
+      "last_game": "5 PTS, 0 REB, 2 AST"
     },
     {
-      "name": "Ja'Kobe Walter",
-      "team_code": "TOR",
-      "pts_heat": 10,
-      "reb_heat": 10,
-      "ast_heat": 10,
-      "tpm_heat": 30,
-      "last_game": "5 PTS, 4 REB, 1 AST"
-    },
-    {
-      "name": "Jamal Shead",
-      "team_code": "TOR",
+      "name": "Christian Anderson",
+      "team_code": "CHA",
       "pts_heat": 10,
       "reb_heat": 0,
-      "ast_heat": 70,
-      "tpm_heat": 20,
-      "last_game": "3 PTS, 3 REB, 8 AST"
+      "ast_heat": 20,
+      "tpm_heat": 30,
+      "last_game": "2 PTS, 0 REB, 0 AST"
     },
     {
-      "name": "Kevin Huerter",
-      "team_code": "DET",
-      "pts_heat": 10,
-      "reb_heat": 30,
-      "ast_heat": 40,
-      "tpm_heat": 10,
-      "last_game": "9 PTS, 7 REB, 3 AST"
-    },
-    {
-      "name": "Josh Giddey",
-      "team_code": "CHI",
-      "pts_heat": 10,
-      "reb_heat": 60,
-      "ast_heat": 100,
-      "tpm_heat": 10,
-      "last_game": "12 PTS, 7 REB, 5 AST"
-    },
-    {
-      "name": "Buddy Hield",
-      "team_code": "CHI",
+      "name": "Landry Shamet",
+      "team_code": "NY",
       "pts_heat": 10,
       "reb_heat": 20,
-      "ast_heat": 20,
-      "tpm_heat": 80,
-      "last_game": "11 PTS, 1 REB, 0 AST"
+      "ast_heat": 10,
+      "tpm_heat": 50,
+      "last_game": "15 PTS, 7 REB, 1 AST"
     },
     {
-      "name": "Fred VanVleet",
-      "team_code": "HOU",
+      "name": "Jose Alvarado",
+      "team_code": "NY",
       "pts_heat": 10,
       "reb_heat": 0,
-      "ast_heat": 70,
-      "tpm_heat": 60,
-      "last_game": "9 PTS, 2 REB, 8 AST"
-    },
-    {
-      "name": "Tari Eason",
-      "team_code": "HOU",
-      "pts_heat": 10,
-      "reb_heat": 30,
       "ast_heat": 0,
       "tpm_heat": 20,
-      "last_game": "8 PTS, 6 REB, 0 AST"
-    },
-    {
-      "name": "Reed Sheppard",
-      "team_code": "HOU",
-      "pts_heat": 10,
-      "reb_heat": 0,
-      "ast_heat": 30,
-      "tpm_heat": 40,
-      "last_game": "18 PTS, 2 REB, 3 AST"
+      "last_game": "5 PTS, 0 REB, 2 AST"
     },
     {
       "name": "Joan Beringer",
@@ -1384,17 +1132,17 @@
       "pts_heat": 10,
       "reb_heat": 0,
       "ast_heat": 20,
-      "tpm_heat": 30,
-      "last_game": "18 PTS, 2 REB, 5 AST"
+      "tpm_heat": 40,
+      "last_game": "13 PTS, 0 REB, 2 AST"
     },
     {
-      "name": "Bones Hyland",
-      "team_code": "MIN",
+      "name": "P.J. Washington",
+      "team_code": "DAL",
       "pts_heat": 10,
-      "reb_heat": 0,
-      "ast_heat": 20,
-      "tpm_heat": 70,
-      "last_game": "17 PTS, 5 REB, 4 AST"
+      "reb_heat": 30,
+      "ast_heat": 0,
+      "tpm_heat": 40,
+      "last_game": "15 PTS, 5 REB, 0 AST"
     },
     {
       "name": "Jaylen Wells",
@@ -1406,13 +1154,40 @@
       "last_game": "7 PTS, 4 REB, 1 AST"
     },
     {
-      "name": "Christian Anderson",
-      "team_code": "CHA",
+      "name": "Klay Thompson",
+      "team_code": "MIA",
       "pts_heat": 10,
       "reb_heat": 0,
       "ast_heat": 20,
+      "tpm_heat": 70,
+      "last_game": "12 PTS, 4 REB, 5 AST"
+    },
+    {
+      "name": "Mario Hezonja",
+      "team_code": "CLE",
+      "pts_heat": 10,
+      "reb_heat": 30,
+      "ast_heat": 10,
+      "tpm_heat": 0,
+      "last_game": "4 PTS, 5 REB, 1 AST"
+    },
+    {
+      "name": "Meleek Thomas",
+      "team_code": "CLE",
+      "pts_heat": 10,
+      "reb_heat": 0,
+      "ast_heat": 0,
       "tpm_heat": 40,
-      "last_game": "3 PTS, 0 REB, 0 AST"
+      "last_game": "5 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Donovan Clingan",
+      "team_code": "POR",
+      "pts_heat": 10,
+      "reb_heat": 90,
+      "ast_heat": 10,
+      "tpm_heat": 10,
+      "last_game": "6 PTS, 10 REB, 3 AST"
     },
     {
       "name": "Neemias Queta",
@@ -1424,346 +1199,337 @@
       "last_game": "8 PTS, 6 REB, 3 AST"
     },
     {
-      "name": "Zach Edey",
-      "team_code": "MEM",
+      "name": "De'Anthony Melton",
+      "team_code": "GS",
       "pts_heat": 10,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "5 PTS, 11 REB, 1 AST"
+      "reb_heat": 10,
+      "ast_heat": 40,
+      "tpm_heat": 20,
+      "last_game": "6 PTS, 5 REB, 3 AST"
     },
     {
-      "name": "Jake LaRavia",
-      "team_code": "LAL",
-      "pts_heat": 0,
+      "name": "Gui Santos",
+      "team_code": "GS",
+      "pts_heat": 10,
       "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "11 PTS, 2 REB, 1 AST"
+      "ast_heat": 20,
+      "tpm_heat": 20,
+      "last_game": "16 PTS, 1 REB, 6 AST"
     },
     {
-      "name": "Walker Kessler",
-      "team_code": "LAL",
-      "pts_heat": 0,
+      "name": "Will Richard",
+      "team_code": "GS",
+      "pts_heat": 10,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 4 REB, 0 AST"
+    },
+    {
+      "name": "Ja'Kobe Walter",
+      "team_code": "TOR",
+      "pts_heat": 10,
+      "reb_heat": 10,
+      "ast_heat": 10,
+      "tpm_heat": 30,
+      "last_game": "5 PTS, 3 REB, 3 AST"
+    },
+    {
+      "name": "Jamison Battle",
+      "team_code": "TOR",
+      "pts_heat": 10,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 40,
+      "last_game": "23 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Jamal Shead",
+      "team_code": "TOR",
+      "pts_heat": 10,
+      "reb_heat": 0,
+      "ast_heat": 70,
+      "tpm_heat": 10,
+      "last_game": "10 PTS, 2 REB, 4 AST"
+    },
+    {
+      "name": "Jalen Green",
+      "team_code": "PHX",
+      "pts_heat": 10,
+      "reb_heat": 10,
+      "ast_heat": 30,
+      "tpm_heat": 20,
+      "last_game": "13 PTS, 5 REB, 5 AST"
+    },
+    {
+      "name": "Fred VanVleet",
+      "team_code": "HOU",
+      "pts_heat": 10,
+      "reb_heat": 0,
+      "ast_heat": 70,
+      "tpm_heat": 50,
+      "last_game": "8 PTS, 3 REB, 6 AST"
+    },
+    {
+      "name": "Reed Sheppard",
+      "team_code": "HOU",
+      "pts_heat": 10,
+      "reb_heat": 0,
+      "ast_heat": 20,
+      "tpm_heat": 40,
+      "last_game": "14 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Onyeka Okongwu",
+      "team_code": "ATL",
+      "pts_heat": 10,
+      "reb_heat": 80,
+      "ast_heat": 20,
+      "tpm_heat": 30,
+      "last_game": "19 PTS, 14 REB, 8 AST"
+    },
+    {
+      "name": "Kyle Filipowski",
+      "team_code": "UTAH",
+      "pts_heat": 10,
+      "reb_heat": 30,
+      "ast_heat": 10,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Tre Johnson",
+      "team_code": "WSH",
+      "pts_heat": 10,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 30,
+      "last_game": "11 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Moussa Diabate",
+      "team_code": "CHA",
+      "pts_heat": 10,
       "reb_heat": 100,
       "ast_heat": 10,
       "tpm_heat": 0,
-      "last_game": "6 PTS, 11 REB, 6 AST"
+      "last_game": "15 PTS, 9 REB, 3 AST"
     },
     {
-      "name": "Matisse Thybulle",
-      "team_code": "LAL",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "3 PTS, 3 REB, 2 AST"
-    },
-    {
-      "name": "Jarred Vanderbilt",
-      "team_code": "LAL",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 1 AST"
-    },
-    {
-      "name": "Sandro Mamukelashvili",
-      "team_code": "LAL",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "6 PTS, 6 REB, 0 AST"
-    },
-    {
-      "name": "Adou Thiero",
-      "team_code": "LAL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Collin Sexton",
-      "team_code": "LAL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "7 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Isaiah Hartenstein",
-      "team_code": "OKC",
-      "pts_heat": 0,
-      "reb_heat": 100,
-      "ast_heat": 20,
-      "tpm_heat": 0,
-      "last_game": "8 PTS, 13 REB, 0 AST"
-    },
-    {
-      "name": "Alex Caruso",
-      "team_code": "OKC",
-      "pts_heat": 0,
-      "reb_heat": 11,
-      "ast_heat": 11,
-      "tpm_heat": 44,
-      "last_game": "9 PTS, 2 REB, 5 AST"
-    },
-    {
-      "name": "Micah Peavy",
-      "team_code": "OKC",
-      "pts_heat": 0,
+      "name": "Buddy Hield",
+      "team_code": "CHI",
+      "pts_heat": 10,
       "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 2 REB, 1 AST"
+      "ast_heat": 20,
+      "tpm_heat": 80,
+      "last_game": "10 PTS, 5 REB, 1 AST"
     },
     {
-      "name": "Wendell Carter Jr.",
-      "team_code": "ORL",
-      "pts_heat": 0,
+      "name": "Josh Giddey",
+      "team_code": "CHI",
+      "pts_heat": 10,
+      "reb_heat": 60,
+      "ast_heat": 90,
+      "tpm_heat": 10,
+      "last_game": "18 PTS, 8 REB, 4 AST"
+    },
+    {
+      "name": "Ivica Zubac",
+      "team_code": "IND",
+      "pts_heat": 10,
       "reb_heat": 80,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "13 PTS, 7 REB, 2 AST"
+      "last_game": "14 PTS, 13 REB, 1 AST"
     },
     {
-      "name": "Goga Bitadze",
-      "team_code": "ORL",
-      "pts_heat": 0,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "8 PTS, 9 REB, 1 AST"
-    },
-    {
-      "name": "Jalen Suggs",
-      "team_code": "ORL",
-      "pts_heat": 0,
-      "reb_heat": 30,
-      "ast_heat": 30,
-      "tpm_heat": 20,
-      "last_game": "13 PTS, 5 REB, 1 AST"
-    },
-    {
-      "name": "Jamal Cain",
-      "team_code": "ORL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Nikola Vucevic",
-      "team_code": "ORL",
-      "pts_heat": 0,
-      "reb_heat": 25,
-      "ast_heat": 0,
-      "tpm_heat": 12,
-      "last_game": "0 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Jevon Carter",
-      "team_code": "ORL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Alex Morales",
-      "team_code": "ORL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Jase Richardson",
-      "team_code": "ORL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Bilal Coulibaly",
-      "team_code": "WSH",
-      "pts_heat": 0,
+      "name": "Kelly Oubre Jr.",
+      "team_code": "IND",
+      "pts_heat": 10,
       "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 40,
+      "last_game": "14 PTS, 7 REB, 0 AST"
+    },
+    {
+      "name": "Ziaire Williams",
+      "team_code": "LAL",
+      "pts_heat": 10,
+      "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 20,
-      "last_game": "7 PTS, 3 REB, 0 AST"
-    },
-    {
-      "name": "Khris Middleton",
-      "team_code": "WSH",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "3 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Anthony Gill",
-      "team_code": "WSH",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Deandre Ayton",
-      "team_code": "WSH",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "4 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Tre Mann",
-      "team_code": "WSH",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Bub Carrington",
-      "team_code": "WSH",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 12,
-      "last_game": "0 PTS, 2 REB, 2 AST"
-    },
-    {
-      "name": "Will Riley",
-      "team_code": "WSH",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "10 PTS, 2 REB, 2 AST"
-    },
-    {
-      "name": "Dyson Daniels",
-      "team_code": "ATL",
-      "pts_heat": 0,
-      "reb_heat": 90,
-      "ast_heat": 70,
-      "tpm_heat": 10,
-      "last_game": "11 PTS, 10 REB, 4 AST"
-    },
-    {
-      "name": "Kingston Flemings",
-      "team_code": "ATL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 37,
-      "tpm_heat": 0,
-      "last_game": "5 PTS, 0 REB, 3 AST"
-    },
-    {
-      "name": "Dorian Finney-Smith",
-      "team_code": "ATL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Corey Kispert",
-      "team_code": "ATL",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "11 PTS, 8 REB, 0 AST"
-    },
-    {
-      "name": "Zuby Ejiofor",
-      "team_code": "ATL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "1 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Luguentz Dort",
-      "team_code": "ATL",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "3 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Aaron Wiggins",
-      "team_code": "ATL",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 60,
-      "last_game": "16 PTS, 0 REB, 2 AST"
-    },
-    {
-      "name": "RayJ Dennis",
-      "team_code": "ATL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 25,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Pacome Dadiet",
-      "team_code": "NY",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Mohamed Diawara",
-      "team_code": "NY",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 12,
       "last_game": "5 PTS, 2 REB, 0 AST"
     },
     {
-      "name": "James Wiseman",
-      "team_code": "NY",
-      "pts_heat": 0,
-      "reb_heat": 25,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
+      "name": "Anthony Black",
+      "team_code": "ORL",
+      "pts_heat": 10,
+      "reb_heat": 30,
+      "ast_heat": 70,
+      "tpm_heat": 10,
+      "last_game": "5 PTS, 4 REB, 6 AST"
     },
     {
-      "name": "Jordan Clarkson",
-      "team_code": "NY",
+      "name": "Derrick Jones Jr.",
+      "team_code": "LAC",
+      "pts_heat": 10,
+      "reb_heat": 30,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "6 PTS, 6 REB, 3 AST"
+    },
+    {
+      "name": "Rui Hachimura",
+      "team_code": "LAC",
+      "pts_heat": 10,
+      "reb_heat": 60,
+      "ast_heat": 10,
+      "tpm_heat": 60,
+      "last_game": "16 PTS, 11 REB, 0 AST"
+    },
+    {
+      "name": "Keaton Wagler",
+      "team_code": "LAC",
+      "pts_heat": 10,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "10 PTS, 8 REB, 1 AST"
+    },
+    {
+      "name": "Kevin Huerter",
+      "team_code": "DET",
+      "pts_heat": 10,
+      "reb_heat": 30,
+      "ast_heat": 40,
+      "tpm_heat": 10,
+      "last_game": "9 PTS, 7 REB, 3 AST"
+    },
+    {
+      "name": "Derik Queen",
+      "team_code": "NO",
+      "pts_heat": 10,
+      "reb_heat": 60,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "14 PTS, 5 REB, 1 AST"
+    },
+    {
+      "name": "Kenrich Williams",
+      "team_code": "OKC",
+      "pts_heat": 10,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 40,
+      "last_game": "8 PTS, 5 REB, 1 AST"
+    },
+    {
+      "name": "Day'Ron Sharpe",
+      "team_code": "BKN",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 50,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 13 REB, 3 AST"
+    },
+    {
+      "name": "Grant Nelson",
+      "team_code": "BKN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 12,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 3 REB, 5 AST"
+    },
+    {
+      "name": "Noah Clowney",
+      "team_code": "BKN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 30,
+      "last_game": "9 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Keon Ellis",
+      "team_code": "BKN",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "5 PTS, 1 REB, 0 AST"
+      "last_game": "0 PTS, 4 REB, 1 AST"
+    },
+    {
+      "name": "Ryan Kalkbrenner",
+      "team_code": "CHA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 5 REB, 1 AST"
+    },
+    {
+      "name": "Sion James",
+      "team_code": "CHA",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "3 PTS, 4 REB, 0 AST"
+    },
+    {
+      "name": "Royce O'Neale",
+      "team_code": "CHA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 28,
+      "last_game": "0 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Grant Williams",
+      "team_code": "CHA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 33,
+      "last_game": "11 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Hannes Steinbach",
+      "team_code": "CHA",
+      "pts_heat": 0,
+      "reb_heat": 33,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "10 PTS, 10 REB, 2 AST"
+    },
+    {
+      "name": "Grayson Allen",
+      "team_code": "CHA",
+      "pts_heat": 0,
+      "reb_heat": 14,
+      "ast_heat": 14,
+      "tpm_heat": 28,
+      "last_game": "15 PTS, 2 REB, 3 AST"
+    },
+    {
+      "name": "Josh Hart",
+      "team_code": "NY",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 50,
+      "tpm_heat": 30,
+      "last_game": "11 PTS, 2 REB, 5 AST"
+    },
+    {
+      "name": "Andre Drummond",
+      "team_code": "NY",
+      "pts_heat": 0,
+      "reb_heat": 33,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
     },
     {
       "name": "Miles McBride",
@@ -1771,8 +1537,8 @@
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "3 PTS, 3 REB, 2 AST"
+      "tpm_heat": 20,
+      "last_game": "5 PTS, 6 REB, 0 AST"
     },
     {
       "name": "Tyler Kolek",
@@ -1782,6 +1548,24 @@
       "ast_heat": 20,
       "tpm_heat": 0,
       "last_game": "2 PTS, 0 REB, 3 AST"
+    },
+    {
+      "name": "Rudy Gobert",
+      "team_code": "MIN",
+      "pts_heat": 0,
+      "reb_heat": 70,
+      "ast_heat": 10,
+      "tpm_heat": 0,
+      "last_game": "11 PTS, 13 REB, 1 AST"
+    },
+    {
+      "name": "Trey Lyles",
+      "team_code": "MIN",
+      "pts_heat": 0,
+      "reb_heat": 40,
+      "ast_heat": 0,
+      "tpm_heat": 30,
+      "last_game": "10 PTS, 7 REB, 1 AST"
     },
     {
       "name": "De'Aaron Fox",
@@ -1835,16 +1619,16 @@
       "reb_heat": 20,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "6 PTS, 4 REB, 2 AST"
+      "last_game": "3 PTS, 1 REB, 1 AST"
     },
     {
       "name": "Naji Marshall",
       "team_code": "DAL",
       "pts_heat": 0,
       "reb_heat": 0,
-      "ast_heat": 20,
+      "ast_heat": 10,
       "tpm_heat": 10,
-      "last_game": "0 PTS, 1 REB, 0 AST"
+      "last_game": "9 PTS, 1 REB, 1 AST"
     },
     {
       "name": "Santi Aldama",
@@ -1853,7 +1637,7 @@
       "reb_heat": 10,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "5 PTS, 11 REB, 3 AST"
+      "last_game": "10 PTS, 3 REB, 1 AST"
     },
     {
       "name": "Morez Johnson Jr.",
@@ -1862,7 +1646,7 @@
       "reb_heat": 20,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "4 PTS, 2 REB, 1 AST"
+      "last_game": "9 PTS, 2 REB, 2 AST"
     },
     {
       "name": "Max Christie",
@@ -1870,8 +1654,8 @@
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
-      "tpm_heat": 22,
-      "last_game": "3 PTS, 2 REB, 0 AST"
+      "tpm_heat": 20,
+      "last_game": "3 PTS, 1 REB, 1 AST"
     },
     {
       "name": "Walter Clayton Jr.",
@@ -1880,412 +1664,7 @@
       "reb_heat": 0,
       "ast_heat": 10,
       "tpm_heat": 10,
-      "last_game": "0 PTS, 0 REB, 1 AST"
-    },
-    {
-      "name": "Jusuf Nurkic",
-      "team_code": "UTAH",
-      "pts_heat": 0,
-      "reb_heat": 60,
-      "ast_heat": 80,
-      "tpm_heat": 0,
-      "last_game": "6 PTS, 8 REB, 7 AST"
-    },
-    {
-      "name": "Jaxson Hayes",
-      "team_code": "UTAH",
-      "pts_heat": 0,
-      "reb_heat": 60,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "18 PTS, 9 REB, 2 AST"
-    },
-    {
-      "name": "Josh Okogie",
-      "team_code": "UTAH",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 3 AST"
-    },
-    {
-      "name": "Cam Thomas",
-      "team_code": "UTAH",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "4 PTS, 2 REB, 3 AST"
-    },
-    {
-      "name": "Sidy Cissoko",
-      "team_code": "POR",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "2 PTS, 4 REB, 3 AST"
-    },
-    {
-      "name": "Micah Potter",
-      "team_code": "POR",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 2 REB, 1 AST"
-    },
-    {
-      "name": "Jayson Kent",
-      "team_code": "POR",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Miles Bridges",
-      "team_code": "PHX",
-      "pts_heat": 0,
-      "reb_heat": 60,
-      "ast_heat": 20,
-      "tpm_heat": 10,
-      "last_game": "13 PTS, 8 REB, 2 AST"
-    },
-    {
-      "name": "Oso Ighodaro",
-      "team_code": "PHX",
-      "pts_heat": 0,
-      "reb_heat": 30,
-      "ast_heat": 20,
-      "tpm_heat": 0,
-      "last_game": "4 PTS, 3 REB, 3 AST"
-    },
-    {
-      "name": "Ryan Dunn",
-      "team_code": "PHX",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 2 REB, 1 AST"
-    },
-    {
-      "name": "Khaman Maluach",
-      "team_code": "PHX",
-      "pts_heat": 0,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "10 PTS, 7 REB, 3 AST"
-    },
-    {
-      "name": "Luke Kennard",
-      "team_code": "PHX",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Jordan Goodwin",
-      "team_code": "PHX",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 20,
-      "tpm_heat": 10,
-      "last_game": "0 PTS, 4 REB, 1 AST"
-    },
-    {
-      "name": "Collin Gillespie",
-      "team_code": "PHX",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 30,
-      "tpm_heat": 40,
-      "last_game": "12 PTS, 6 REB, 8 AST"
-    },
-    {
-      "name": "Herbert Jones",
-      "team_code": "NO",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "3 PTS, 3 REB, 1 AST"
-    },
-    {
-      "name": "Yves Missi",
-      "team_code": "NO",
-      "pts_heat": 0,
-      "reb_heat": 70,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 5 REB, 0 AST"
-    },
-    {
-      "name": "Karlo Matkovic",
-      "team_code": "NO",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "1 PTS, 3 REB, 0 AST"
-    },
-    {
-      "name": "John Tonje",
-      "team_code": "POR",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Robert Williams III",
-      "team_code": "POR",
-      "pts_heat": 0,
-      "reb_heat": 55,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 10 REB, 1 AST"
-    },
-    {
-      "name": "Branden Carlson",
-      "team_code": "POR",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Yang Hansen",
-      "team_code": "POR",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 2 REB, 1 AST"
-    },
-    {
-      "name": "Jabari Walker",
-      "team_code": "PHI",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Dean Wade",
-      "team_code": "PHI",
-      "pts_heat": 0,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "5 PTS, 4 REB, 0 AST"
-    },
-    {
-      "name": "Justin Edwards",
-      "team_code": "PHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 14,
-      "last_game": "2 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Dominick Barlow",
-      "team_code": "PHI",
-      "pts_heat": 0,
-      "reb_heat": 42,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "12 PTS, 5 REB, 2 AST"
-    },
-    {
-      "name": "Adem Bona",
-      "team_code": "PHI",
-      "pts_heat": 0,
-      "reb_heat": 25,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "6 PTS, 3 REB, 1 AST"
-    },
-    {
-      "name": "Kentavious Caldwell-Pope",
-      "team_code": "PHI",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "3 PTS, 1 REB, 1 AST"
-    },
-    {
-      "name": "Anfernee Simons",
-      "team_code": "PHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 50,
-      "last_game": "6 PTS, 3 REB, 1 AST"
-    },
-    {
-      "name": "Labaron Philon Jr.",
-      "team_code": "PHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "10 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Pete Nance",
-      "team_code": "MIL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "5 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Ousmane Dieng",
-      "team_code": "MIL",
-      "pts_heat": 0,
-      "reb_heat": 33,
-      "ast_heat": 50,
-      "tpm_heat": 33,
-      "last_game": "9 PTS, 6 REB, 6 AST"
-    },
-    {
-      "name": "Nate Ament",
-      "team_code": "MIL",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 1 AST"
-    },
-    {
-      "name": "Jericho Sims",
-      "team_code": "MIL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "1 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Caris LeVert",
-      "team_code": "MIL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "AJ Green",
-      "team_code": "MIL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 50,
-      "last_game": "13 PTS, 2 REB, 1 AST"
-    },
-    {
-      "name": "Isaiah Collier",
-      "team_code": "UTAH",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 50,
-      "tpm_heat": 0,
-      "last_game": "11 PTS, 4 REB, 5 AST"
-    },
-    {
-      "name": "Koa Peat",
-      "team_code": "PHX",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Josh Green",
-      "team_code": "UTAH",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 1 AST"
-    },
-    {
-      "name": "Draymond Green",
-      "team_code": "GS",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 40,
-      "tpm_heat": 10,
-      "last_game": "5 PTS, 10 REB, 9 AST"
-    },
-    {
-      "name": "Georges Niang",
-      "team_code": "GS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "2 PTS, 4 REB, 0 AST"
-    },
-    {
-      "name": "Graham Ike",
-      "team_code": "GS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Malevy Leons",
-      "team_code": "GS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Al Horford",
-      "team_code": "GS",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 3 REB, 0 AST"
-    },
-    {
-      "name": "Charles Bassey",
-      "team_code": "GS",
-      "pts_heat": 0,
-      "reb_heat": 60,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "14 PTS, 11 REB, 1 AST"
-    },
-    {
-      "name": "Gary Payton II",
-      "team_code": "GS",
-      "pts_heat": 0,
-      "reb_heat": 11,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "6 PTS, 2 REB, 0 AST"
+      "last_game": "8 PTS, 0 REB, 0 AST"
     },
     {
       "name": "Harrison Barnes",
@@ -2297,10 +1676,19 @@
       "last_game": "0 PTS, 2 REB, 3 AST"
     },
     {
+      "name": "David Jones Garcia",
+      "team_code": "SA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 2 REB, 0 AST"
+    },
+    {
       "name": "Tarris Reed Jr.",
       "team_code": "SA",
       "pts_heat": 0,
-      "reb_heat": 14,
+      "reb_heat": 16,
       "ast_heat": 0,
       "tpm_heat": 0,
       "last_game": "0 PTS, 6 REB, 0 AST"
@@ -2315,798 +1703,6 @@
       "last_game": "8 PTS, 1 REB, 0 AST"
     },
     {
-      "name": "Bobby Portis",
-      "team_code": "MIA",
-      "pts_heat": 0,
-      "reb_heat": 30,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "11 PTS, 6 REB, 0 AST"
-    },
-    {
-      "name": "Andrew Wiggins",
-      "team_code": "MIA",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "10 PTS, 5 REB, 2 AST"
-    },
-    {
-      "name": "Myron Gardner",
-      "team_code": "MIA",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "6 PTS, 4 REB, 0 AST"
-    },
-    {
-      "name": "Tim Hardaway Jr.",
-      "team_code": "MIA",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Ryan Conwell",
-      "team_code": "MIA",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "8 PTS, 3 REB, 1 AST"
-    },
-    {
-      "name": "Peyton Watson",
-      "team_code": "CLE",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "18 PTS, 4 REB, 0 AST"
-    },
-    {
-      "name": "Jaylon Tyson",
-      "team_code": "CLE",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 22,
-      "last_game": "3 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Thomas Bryant",
-      "team_code": "CLE",
-      "pts_heat": 0,
-      "reb_heat": 30,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "6 PTS, 3 REB, 0 AST"
-    },
-    {
-      "name": "Andrew Nembhard",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 90,
-      "tpm_heat": 20,
-      "last_game": "5 PTS, 2 REB, 6 AST"
-    },
-    {
-      "name": "Aaron Nesmith",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 10,
-      "tpm_heat": 10,
-      "last_game": "17 PTS, 2 REB, 4 AST"
-    },
-    {
-      "name": "Larry Nance Jr.",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "7 PTS, 4 REB, 1 AST"
-    },
-    {
-      "name": "Obi Toppin",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "13 PTS, 6 REB, 1 AST"
-    },
-    {
-      "name": "Jalen Slawson",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "3 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Jarace Walker",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 11,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "1 PTS, 3 REB, 0 AST"
-    },
-    {
-      "name": "Jay Huff",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 11,
-      "last_game": "0 PTS, 2 REB, 1 AST"
-    },
-    {
-      "name": "T.J. McConnell",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 75,
-      "tpm_heat": 0,
-      "last_game": "5 PTS, 1 REB, 6 AST"
-    },
-    {
-      "name": "Quenton Jackson",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 10,
-      "tpm_heat": 0,
-      "last_game": "13 PTS, 1 REB, 3 AST"
-    },
-    {
-      "name": "Braden Smith",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 42,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Norchad Omier",
-      "team_code": "CLE",
-      "pts_heat": 0,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 4 REB, 2 AST"
-    },
-    {
-      "name": "Isaiah Jackson",
-      "team_code": "LAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "10 PTS, 4 REB, 1 AST"
-    },
-    {
-      "name": "Baba Miller",
-      "team_code": "LAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "4 PTS, 6 REB, 2 AST"
-    },
-    {
-      "name": "Kris Dunn",
-      "team_code": "LAC",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 20,
-      "tpm_heat": 0,
-      "last_game": "5 PTS, 6 REB, 2 AST"
-    },
-    {
-      "name": "Max Strus",
-      "team_code": "LAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 10,
-      "tpm_heat": 30,
-      "last_game": "10 PTS, 4 REB, 5 AST"
-    },
-    {
-      "name": "Day'Ron Sharpe",
-      "team_code": "BKN",
-      "pts_heat": 0,
-      "reb_heat": 50,
-      "ast_heat": 60,
-      "tpm_heat": 0,
-      "last_game": "4 PTS, 9 REB, 5 AST"
-    },
-    {
-      "name": "Grant Nelson",
-      "team_code": "BKN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "6 PTS, 3 REB, 3 AST"
-    },
-    {
-      "name": "Noah Clowney",
-      "team_code": "BKN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "9 PTS, 4 REB, 1 AST"
-    },
-    {
-      "name": "Keon Ellis",
-      "team_code": "BKN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "9 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Brooks Barnhizer",
-      "team_code": "OKC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Nique Clifford",
-      "team_code": "OKC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 5 REB, 1 AST"
-    },
-    {
-      "name": "Trendon Watford",
-      "team_code": "NO",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "3 PTS, 5 REB, 2 AST"
-    },
-    {
-      "name": "DeAndre Jordan",
-      "team_code": "NO",
-      "pts_heat": 0,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "3 PTS, 11 REB, 1 AST"
-    },
-    {
-      "name": "Precious Achiuwa",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 25,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "9 PTS, 5 REB, 2 AST"
-    },
-    {
-      "name": "Keegan Murray",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "17 PTS, 6 REB, 2 AST"
-    },
-    {
-      "name": "Leaky Black",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "4 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Alex Karaban",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Dylan Cardwell",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Gabe Vincent",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 20,
-      "tpm_heat": 20,
-      "last_game": "9 PTS, 0 REB, 5 AST"
-    },
-    {
-      "name": "Daeqwon Plowden",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 14,
-      "last_game": "3 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Emanuel Sharp",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Aaron Gordon",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 30,
-      "ast_heat": 10,
-      "tpm_heat": 0,
-      "last_game": "9 PTS, 7 REB, 4 AST"
-    },
-    {
-      "name": "Cameron Johnson",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 20,
-      "tpm_heat": 30,
-      "last_game": "3 PTS, 3 REB, 2 AST"
-    },
-    {
-      "name": "Marvin Bagley III",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "9 PTS, 4 REB, 0 AST"
-    },
-    {
-      "name": "Spencer Jones",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Trevon Brazile",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "5 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "DeMar DeRozan",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "19 PTS, 5 REB, 2 AST"
-    },
-    {
-      "name": "Julian Strawther",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "7 PTS, 6 REB, 2 AST"
-    },
-    {
-      "name": "Ryan Nembhard",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 20,
-      "tpm_heat": 0,
-      "last_game": "11 PTS, 1 REB, 3 AST"
-    },
-    {
-      "name": "Jakob Poeltl",
-      "team_code": "TOR",
-      "pts_heat": 0,
-      "reb_heat": 80,
-      "ast_heat": 20,
-      "tpm_heat": 0,
-      "last_game": "18 PTS, 10 REB, 2 AST"
-    },
-    {
-      "name": "Trayce Jackson-Davis",
-      "team_code": "TOR",
-      "pts_heat": 0,
-      "reb_heat": 16,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 3 REB, 0 AST"
-    },
-    {
-      "name": "Jamison Battle",
-      "team_code": "TOR",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "14 PTS, 5 REB, 2 AST"
-    },
-    {
-      "name": "Collin Murray-Boyles",
-      "team_code": "TOR",
-      "pts_heat": 0,
-      "reb_heat": 30,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "6 PTS, 4 REB, 2 AST"
-    },
-    {
-      "name": "Alijah Martin",
-      "team_code": "TOR",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "9 PTS, 1 REB, 1 AST"
-    },
-    {
-      "name": "Tony Bradley",
-      "team_code": "UTAH",
-      "pts_heat": 0,
-      "reb_heat": 25,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "1 PTS, 5 REB, 0 AST"
-    },
-    {
-      "name": "Josh Hart",
-      "team_code": "NY",
-      "pts_heat": 0,
-      "reb_heat": 50,
-      "ast_heat": 40,
-      "tpm_heat": 30,
-      "last_game": "15 PTS, 8 REB, 4 AST"
-    },
-    {
-      "name": "Andre Drummond",
-      "team_code": "NY",
-      "pts_heat": 0,
-      "reb_heat": 33,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "6 PTS, 5 REB, 1 AST"
-    },
-    {
-      "name": "Ausar Thompson",
-      "team_code": "DET",
-      "pts_heat": 0,
-      "reb_heat": 60,
-      "ast_heat": 70,
-      "tpm_heat": 0,
-      "last_game": "12 PTS, 11 REB, 7 AST"
-    },
-    {
-      "name": "Paul Reed",
-      "team_code": "DET",
-      "pts_heat": 0,
-      "reb_heat": 50,
-      "ast_heat": 10,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 1 REB, 2 AST"
-    },
-    {
-      "name": "Javonte Green",
-      "team_code": "DET",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 0,
-      "tpm_heat": 20,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Elijah Harkless",
-      "team_code": "DET",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 33,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 2 AST"
-    },
-    {
-      "name": "Chaz Lanier",
-      "team_code": "DET",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 25,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Isaac Okoro",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "1 PTS, 4 REB, 2 AST"
-    },
-    {
-      "name": "Patrick Williams",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "5 PTS, 1 REB, 2 AST"
-    },
-    {
-      "name": "Leonard Miller",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 2 REB, 1 AST"
-    },
-    {
-      "name": "Noa Essengue",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "6 PTS, 3 REB, 1 AST"
-    },
-    {
-      "name": "Nic Claxton",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "11 PTS, 3 REB, 0 AST"
-    },
-    {
-      "name": "Tre Jones",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 80,
-      "tpm_heat": 0,
-      "last_game": "10 PTS, 5 REB, 6 AST"
-    },
-    {
-      "name": "Jordan Hawkins",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 33,
-      "last_game": "3 PTS, 1 REB, 3 AST"
-    },
-    {
-      "name": "Dailyn Swain",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "12 PTS, 2 REB, 3 AST"
-    },
-    {
-      "name": "Craig Porter Jr.",
-      "team_code": "CLE",
-      "pts_heat": 0,
-      "reb_heat": 14,
-      "ast_heat": 14,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Zach LaVine",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 20,
-      "tpm_heat": 20,
-      "last_game": "18 PTS, 6 REB, 2 AST"
-    },
-    {
-      "name": "Malik Monk",
-      "team_code": "SAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 12,
-      "tpm_heat": 25,
-      "last_game": "15 PTS, 3 REB, 1 AST"
-    },
-    {
-      "name": "Cameron Carr",
-      "team_code": "LAL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "9 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Tacko Fall",
-      "team_code": "PHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 3 REB, 0 AST"
-    },
-    {
-      "name": "Jae'Sean Tate",
-      "team_code": "HOU",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Isaiah Crawford",
-      "team_code": "HOU",
-      "pts_heat": 0,
-      "reb_heat": 14,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Steven Adams",
-      "team_code": "HOU",
-      "pts_heat": 0,
-      "reb_heat": 28,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "3 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Oscar Tshiebwe",
-      "team_code": "HOU",
-      "pts_heat": 0,
-      "reb_heat": 16,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Marcus Smart",
-      "team_code": "HOU",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 22,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 4 REB, 2 AST"
-    },
-    {
-      "name": "Bogdan Bogdanovic",
-      "team_code": "HOU",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "8 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Bruce Thornton",
-      "team_code": "HOU",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Kobe Brown",
-      "team_code": "IND",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "4 PTS, 0 REB, 1 AST"
-    },
-    {
-      "name": "Tyus Jones",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 3 AST"
-    },
-    {
-      "name": "Rudy Gobert",
-      "team_code": "MIN",
-      "pts_heat": 0,
-      "reb_heat": 70,
-      "ast_heat": 10,
-      "tpm_heat": 0,
-      "last_game": "9 PTS, 7 REB, 2 AST"
-    },
-    {
-      "name": "Trey Lyles",
-      "team_code": "MIN",
-      "pts_heat": 0,
-      "reb_heat": 40,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "17 PTS, 10 REB, 0 AST"
-    },
-    {
-      "name": "Josh Dix",
-      "team_code": "OKC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 25,
-      "last_game": "3 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Nikola Topic",
-      "team_code": "OKC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 1 AST"
-    },
-    {
-      "name": "Kobe Sanders",
-      "team_code": "LAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "2 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Gradey Dick",
-      "team_code": "LAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 2 REB, 1 AST"
-    },
-    {
       "name": "Kris Murray",
       "team_code": "MEM",
       "pts_heat": 0,
@@ -3114,15 +1710,6 @@
       "ast_heat": 0,
       "tpm_heat": 0,
       "last_game": "5 PTS, 1 REB, 1 AST"
-    },
-    {
-      "name": "Lawson Lovering",
-      "team_code": "MEM",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
     },
     {
       "name": "Olivier-Maxence Prosper",
@@ -3152,6 +1739,15 @@
       "last_game": "8 PTS, 6 REB, 0 AST"
     },
     {
+      "name": "Quinten Post",
+      "team_code": "MEM",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
       "name": "Jahmai Mashack",
       "team_code": "MEM",
       "pts_heat": 0,
@@ -3170,8 +1766,161 @@
       "last_game": "5 PTS, 3 REB, 3 AST"
     },
     {
-      "name": "Caleb Love",
-      "team_code": "PHI",
+      "name": "Zyon Pullin",
+      "team_code": "MIN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "12 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Leaky Black",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Keegan Murray",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "15 PTS, 9 REB, 2 AST"
+    },
+    {
+      "name": "Precious Achiuwa",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 33,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "9 PTS, 7 REB, 1 AST"
+    },
+    {
+      "name": "Maxime Raynaud",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 33,
+      "tpm_heat": 0,
+      "last_game": "11 PTS, 3 REB, 2 AST"
+    },
+    {
+      "name": "Gabe Vincent",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 16,
+      "tpm_heat": 16,
+      "last_game": "0 PTS, 0 REB, 3 AST"
+    },
+    {
+      "name": "Malik Monk",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 11,
+      "tpm_heat": 22,
+      "last_game": "4 PTS, 1 REB, 1 AST"
+    },
+    {
+      "name": "Emanuel Sharp",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "9 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Bobby Portis",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 30,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "10 PTS, 5 REB, 0 AST"
+    },
+    {
+      "name": "Andrew Wiggins",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "12 PTS, 3 REB, 3 AST"
+    },
+    {
+      "name": "Myron Gardner",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Tim Hardaway Jr.",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Ryan Conwell",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 30,
+      "last_game": "19 PTS, 0 REB, 1 AST"
+    },
+    {
+      "name": "Peyton Watson",
+      "team_code": "CLE",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "2 PTS, 4 REB, 1 AST"
+    },
+    {
+      "name": "Jaylon Tyson",
+      "team_code": "CLE",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 22,
+      "last_game": "10 PTS, 3 REB, 2 AST"
+    },
+    {
+      "name": "Thomas Bryant",
+      "team_code": "CLE",
+      "pts_heat": 0,
+      "reb_heat": 30,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "6 PTS, 3 REB, 0 AST"
+    },
+    {
+      "name": "Tyrese Proctor",
+      "team_code": "CLE",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "6 PTS, 4 REB, 1 AST"
+    },
+    {
+      "name": "Lawson Lovering",
+      "team_code": "MEM",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
@@ -3179,31 +1928,715 @@
       "last_game": "0 PTS, 1 REB, 0 AST"
     },
     {
-      "name": "Rayan Rupert",
-      "team_code": "PHI",
+      "name": "Sidy Cissoko",
+      "team_code": "POR",
       "pts_heat": 0,
-      "reb_heat": 33,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 30,
+      "last_game": "14 PTS, 2 REB, 3 AST"
+    },
+    {
+      "name": "John Tonje",
+      "team_code": "POR",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Robert Williams III",
+      "team_code": "POR",
+      "pts_heat": 0,
+      "reb_heat": 55,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "3 PTS, 10 REB, 0 AST"
+    },
+    {
+      "name": "Micah Potter",
+      "team_code": "POR",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 5 REB, 2 AST"
+    },
+    {
+      "name": "Branden Carlson",
+      "team_code": "POR",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Jayson Kent",
+      "team_code": "POR",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "3 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Chris Youngblood",
+      "team_code": "POR",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Craig Porter Jr.",
+      "team_code": "CLE",
+      "pts_heat": 0,
+      "reb_heat": 14,
+      "ast_heat": 14,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Simone Fontecchio",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "6 PTS, 0 REB, 1 AST"
+    },
+    {
+      "name": "Dru Smith",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 33,
+      "tpm_heat": 0,
+      "last_game": "6 PTS, 4 REB, 6 AST"
+    },
+    {
+      "name": "Sam Hauser",
+      "team_code": "BOS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 30,
+      "last_game": "3 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Derrick White",
+      "team_code": "BOS",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 70,
+      "tpm_heat": 10,
+      "last_game": "16 PTS, 1 REB, 5 AST"
+    },
+    {
+      "name": "Hugo Gonzalez",
+      "team_code": "BOS",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "11 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Chris Cenac Jr.",
+      "team_code": "BOS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 5 REB, 2 AST"
+    },
+    {
+      "name": "Luka Garza",
+      "team_code": "BOS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Mike Conley",
+      "team_code": "BOS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 20,
+      "tpm_heat": 20,
+      "last_game": "3 PTS, 1 REB, 1 AST"
+    },
+    {
+      "name": "Ron Harper Jr.",
+      "team_code": "BOS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Baylor Scheierman",
+      "team_code": "BOS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "2 PTS, 2 REB, 2 AST"
+    },
+    {
+      "name": "Jordan Walsh",
+      "team_code": "BOS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "2 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Draymond Green",
+      "team_code": "GS",
+      "pts_heat": 0,
+      "reb_heat": 22,
+      "ast_heat": 33,
+      "tpm_heat": 11,
+      "last_game": "5 PTS, 10 REB, 9 AST"
+    },
+    {
+      "name": "Charles Bassey",
+      "team_code": "GS",
+      "pts_heat": 0,
+      "reb_heat": 70,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "14 PTS, 9 REB, 0 AST"
+    },
+    {
+      "name": "Georges Niang",
+      "team_code": "GS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "9 PTS, 3 REB, 4 AST"
+    },
+    {
+      "name": "Al Horford",
+      "team_code": "GS",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "12 PTS, 4 REB, 4 AST"
+    },
+    {
+      "name": "Gary Payton II",
+      "team_code": "GS",
+      "pts_heat": 0,
+      "reb_heat": 10,
       "ast_heat": 0,
       "tpm_heat": 0,
       "last_game": "0 PTS, 3 REB, 1 AST"
     },
     {
-      "name": "Grant Williams",
-      "team_code": "CHA",
+      "name": "Josh Minott",
+      "team_code": "BKN",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
-      "tpm_heat": 25,
-      "last_game": "0 PTS, 4 REB, 1 AST"
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
     },
     {
-      "name": "Royce O'Neale",
-      "team_code": "CHA",
+      "name": "Chaney Johnson",
+      "team_code": "BKN",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
-      "tpm_heat": 28,
-      "last_game": "0 PTS, 2 REB, 0 AST"
+      "tpm_heat": 0,
+      "last_game": "7 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Terance Mann",
+      "team_code": "BKN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Jakob Poeltl",
+      "team_code": "TOR",
+      "pts_heat": 0,
+      "reb_heat": 90,
+      "ast_heat": 20,
+      "tpm_heat": 0,
+      "last_game": "10 PTS, 9 REB, 0 AST"
+    },
+    {
+      "name": "Collin Murray-Boyles",
+      "team_code": "TOR",
+      "pts_heat": 0,
+      "reb_heat": 30,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "15 PTS, 5 REB, 1 AST"
+    },
+    {
+      "name": "Alijah Martin",
+      "team_code": "TOR",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "5 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Dylan Cardwell",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Daeqwon Plowden",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 14,
+      "last_game": "3 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Aaron Gordon",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 30,
+      "ast_heat": 20,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 3 REB, 5 AST"
+    },
+    {
+      "name": "Cameron Johnson",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 20,
+      "tpm_heat": 40,
+      "last_game": "13 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Marvin Bagley III",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "5 PTS, 3 REB, 0 AST"
+    },
+    {
+      "name": "Trevon Brazile",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "15 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "DeMar DeRozan",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "15 PTS, 2 REB, 3 AST"
+    },
+    {
+      "name": "Julian Strawther",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 33,
+      "last_game": "17 PTS, 5 REB, 2 AST"
+    },
+    {
+      "name": "Ryan Nembhard",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 16,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 2 REB, 2 AST"
+    },
+    {
+      "name": "Miles Bridges",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 20,
+      "tpm_heat": 10,
+      "last_game": "11 PTS, 3 REB, 2 AST"
+    },
+    {
+      "name": "Oso Ighodaro",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 20,
+      "tpm_heat": 0,
+      "last_game": "3 PTS, 4 REB, 2 AST"
+    },
+    {
+      "name": "Ryan Dunn",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "5 PTS, 6 REB, 1 AST"
+    },
+    {
+      "name": "Khaman Maluach",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "4 PTS, 9 REB, 0 AST"
+    },
+    {
+      "name": "Luke Kennard",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Jordan Goodwin",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 30,
+      "ast_heat": 20,
+      "tpm_heat": 10,
+      "last_game": "14 PTS, 8 REB, 0 AST"
+    },
+    {
+      "name": "Collin Gillespie",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 30,
+      "tpm_heat": 40,
+      "last_game": "3 PTS, 0 REB, 3 AST"
+    },
+    {
+      "name": "Tari Eason",
+      "team_code": "HOU",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "11 PTS, 6 REB, 0 AST"
+    },
+    {
+      "name": "Isaiah Crawford",
+      "team_code": "HOU",
+      "pts_heat": 0,
+      "reb_heat": 14,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Steven Adams",
+      "team_code": "HOU",
+      "pts_heat": 0,
+      "reb_heat": 25,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "6 PTS, 6 REB, 0 AST"
+    },
+    {
+      "name": "Marcus Smart",
+      "team_code": "HOU",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 22,
+      "tpm_heat": 0,
+      "last_game": "3 PTS, 3 REB, 3 AST"
+    },
+    {
+      "name": "Bogdan Bogdanovic",
+      "team_code": "HOU",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "2 PTS, 2 REB, 2 AST"
+    },
+    {
+      "name": "Dyson Daniels",
+      "team_code": "ATL",
+      "pts_heat": 0,
+      "reb_heat": 90,
+      "ast_heat": 70,
+      "tpm_heat": 10,
+      "last_game": "11 PTS, 10 REB, 4 AST"
+    },
+    {
+      "name": "Kingston Flemings",
+      "team_code": "ATL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 37,
+      "tpm_heat": 0,
+      "last_game": "5 PTS, 0 REB, 3 AST"
+    },
+    {
+      "name": "Corey Kispert",
+      "team_code": "ATL",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 30,
+      "last_game": "11 PTS, 8 REB, 0 AST"
+    },
+    {
+      "name": "Zuby Ejiofor",
+      "team_code": "ATL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "1 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Luguentz Dort",
+      "team_code": "ATL",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "3 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Aaron Wiggins",
+      "team_code": "ATL",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 60,
+      "last_game": "16 PTS, 0 REB, 2 AST"
+    },
+    {
+      "name": "Jusuf Nurkic",
+      "team_code": "UTAH",
+      "pts_heat": 0,
+      "reb_heat": 66,
+      "ast_heat": 83,
+      "tpm_heat": 0,
+      "last_game": "8 PTS, 11 REB, 6 AST"
+    },
+    {
+      "name": "Josh Green",
+      "team_code": "UTAH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 0 REB, 1 AST"
+    },
+    {
+      "name": "Brice Sensabaugh",
+      "team_code": "UTAH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 10,
+      "tpm_heat": 40,
+      "last_game": "13 PTS, 3 REB, 3 AST"
+    },
+    {
+      "name": "Jaxson Hayes",
+      "team_code": "UTAH",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "19 PTS, 2 REB, 4 AST"
+    },
+    {
+      "name": "Josh Okogie",
+      "team_code": "UTAH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Zach LaVine",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 20,
+      "tpm_heat": 20,
+      "last_game": "18 PTS, 6 REB, 2 AST"
+    },
+    {
+      "name": "Alex Karaban",
+      "team_code": "SAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Brandon Williams",
+      "team_code": "GS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 16,
+      "tpm_heat": 0,
+      "last_game": "12 PTS, 3 REB, 2 AST"
+    },
+    {
+      "name": "Tony Bradley",
+      "team_code": "UTAH",
+      "pts_heat": 0,
+      "reb_heat": 25,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "1 PTS, 5 REB, 0 AST"
+    },
+    {
+      "name": "Isaiah Collier",
+      "team_code": "UTAH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 60,
+      "tpm_heat": 0,
+      "last_game": "11 PTS, 4 REB, 5 AST"
+    },
+    {
+      "name": "Oscar Tshiebwe",
+      "team_code": "HOU",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Alpha Diallo",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Zeke Nnaji",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "3 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Tyus Jones",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Malevy Leons",
+      "team_code": "GS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 2 REB, 2 AST"
+    },
+    {
+      "name": "Alex Sarr",
+      "team_code": "WSH",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "6 PTS, 5 REB, 2 AST"
+    },
+    {
+      "name": "Khris Middleton",
+      "team_code": "WSH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "5 PTS, 3 REB, 2 AST"
+    },
+    {
+      "name": "Anthony Gill",
+      "team_code": "WSH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Deandre Ayton",
+      "team_code": "WSH",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "4 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Tre Mann",
+      "team_code": "WSH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Bilal Coulibaly",
+      "team_code": "WSH",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "5 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Will Riley",
+      "team_code": "WSH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "5 PTS, 2 REB, 1 AST"
     },
     {
       "name": "Tidjane Salaun",
@@ -3215,31 +2648,787 @@
       "last_game": "2 PTS, 2 REB, 0 AST"
     },
     {
-      "name": "Ryan Kalkbrenner",
-      "team_code": "CHA",
+      "name": "Isaac Okoro",
+      "team_code": "CHI",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "9 PTS, 3 REB, 2 AST"
+    },
+    {
+      "name": "Nic Claxton",
+      "team_code": "CHI",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "5 PTS, 6 REB, 2 AST"
+    },
+    {
+      "name": "Zach Collins",
+      "team_code": "CHI",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "0 PTS, 2 REB, 2 AST"
+      "last_game": "7 PTS, 1 REB, 0 AST"
     },
     {
-      "name": "Sion James",
-      "team_code": "CHA",
+      "name": "Patrick Williams",
+      "team_code": "CHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "0 PTS, 1 REB, 3 AST"
+    },
+    {
+      "name": "Noa Essengue",
+      "team_code": "CHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "9 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Tre Jones",
+      "team_code": "CHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 70,
+      "tpm_heat": 0,
+      "last_game": "17 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Jordan Hawkins",
+      "team_code": "CHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 37,
+      "last_game": "3 PTS, 1 REB, 3 AST"
+    },
+    {
+      "name": "Andrew Nembhard",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 80,
+      "tpm_heat": 10,
+      "last_game": "4 PTS, 4 REB, 4 AST"
+    },
+    {
+      "name": "Aaron Nesmith",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 10,
+      "tpm_heat": 10,
+      "last_game": "10 PTS, 6 REB, 4 AST"
+    },
+    {
+      "name": "Obi Toppin",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "9 PTS, 5 REB, 0 AST"
+    },
+    {
+      "name": "Jalen Slawson",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "3 PTS, 0 REB, 2 AST"
+    },
+    {
+      "name": "Jay Huff",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 22,
+      "last_game": "13 PTS, 5 REB, 1 AST"
+    },
+    {
+      "name": "T.J. McConnell",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 62,
+      "tpm_heat": 0,
+      "last_game": "4 PTS, 1 REB, 4 AST"
+    },
+    {
+      "name": "Cam Thomas",
+      "team_code": "UTAH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "8 PTS, 4 REB, 3 AST"
+    },
+    {
+      "name": "Jake LaRavia",
+      "team_code": "LAL",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 4 REB, 3 AST"
+    },
+    {
+      "name": "Walker Kessler",
+      "team_code": "LAL",
+      "pts_heat": 0,
+      "reb_heat": 100,
+      "ast_heat": 10,
+      "tpm_heat": 0,
+      "last_game": "12 PTS, 12 REB, 4 AST"
+    },
+    {
+      "name": "Matisse Thybulle",
+      "team_code": "LAL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "10 PTS, 5 REB, 3 AST"
+    },
+    {
+      "name": "Sandro Mamukelashvili",
+      "team_code": "LAL",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "10 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Adou Thiero",
+      "team_code": "LAL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Carson Cooper",
+      "team_code": "LAL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "4 PTS, 4 REB, 4 AST"
+    },
+    {
+      "name": "Collin Sexton",
+      "team_code": "LAL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "16 PTS, 3 REB, 2 AST"
+    },
+    {
+      "name": "Kentavious Caldwell-Pope",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "3 PTS, 1 REB, 1 AST"
+    },
+    {
+      "name": "Anfernee Simons",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 50,
+      "last_game": "6 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Jabari Walker",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Justin Edwards",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 14,
+      "last_game": "2 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Tacko Fall",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 3 REB, 0 AST"
+    },
+    {
+      "name": "Caleb Love",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Labaron Philon Jr.",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "10 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Wendell Carter Jr.",
+      "team_code": "ORL",
+      "pts_heat": 0,
+      "reb_heat": 80,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "18 PTS, 11 REB, 0 AST"
+    },
+    {
+      "name": "Jalen Suggs",
+      "team_code": "ORL",
+      "pts_heat": 0,
+      "reb_heat": 30,
+      "ast_heat": 30,
+      "tpm_heat": 20,
+      "last_game": "3 PTS, 6 REB, 3 AST"
+    },
+    {
+      "name": "Jamal Cain",
+      "team_code": "ORL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Goga Bitadze",
+      "team_code": "ORL",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "6 PTS, 9 REB, 0 AST"
+    },
+    {
+      "name": "Jevon Carter",
+      "team_code": "ORL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Norchad Omier",
+      "team_code": "CLE",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "8 PTS, 9 REB, 1 AST"
+    },
+    {
+      "name": "Pete Nance",
+      "team_code": "MIL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "10 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Ousmane Dieng",
+      "team_code": "MIL",
+      "pts_heat": 0,
+      "reb_heat": 33,
+      "ast_heat": 50,
+      "tpm_heat": 33,
+      "last_game": "4 PTS, 1 REB, 1 AST"
+    },
+    {
+      "name": "Nate Ament",
+      "team_code": "MIL",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "19 PTS, 5 REB, 2 AST"
+    },
+    {
+      "name": "Jericho Sims",
+      "team_code": "MIL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "1 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Caris LeVert",
+      "team_code": "MIL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "AJ Green",
+      "team_code": "MIL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 50,
+      "last_game": "5 PTS, 1 REB, 1 AST"
+    },
+    {
+      "name": "Isaiah Jackson",
+      "team_code": "LAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "7 PTS, 3 REB, 0 AST"
+    },
+    {
+      "name": "Baba Miller",
+      "team_code": "LAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "16 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Yanic Konan Niederhauser",
+      "team_code": "LAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Kris Dunn",
+      "team_code": "LAC",
       "pts_heat": 0,
       "reb_heat": 20,
       "ast_heat": 10,
       "tpm_heat": 0,
-      "last_game": "4 PTS, 2 REB, 0 AST"
+      "last_game": "0 PTS, 3 REB, 4 AST"
     },
     {
-      "name": "Liam McNeeley",
-      "team_code": "CHA",
+      "name": "Max Strus",
+      "team_code": "LAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 10,
+      "tpm_heat": 30,
+      "last_game": "5 PTS, 4 REB, 1 AST"
+    },
+    {
+      "name": "Kobe Sanders",
+      "team_code": "LAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 10,
+      "last_game": "6 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Ausar Thompson",
+      "team_code": "DET",
+      "pts_heat": 0,
+      "reb_heat": 60,
+      "ast_heat": 70,
+      "tpm_heat": 0,
+      "last_game": "12 PTS, 11 REB, 7 AST"
+    },
+    {
+      "name": "Paul Reed",
+      "team_code": "DET",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 10,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 1 REB, 2 AST"
+    },
+    {
+      "name": "Ronald Holland II",
+      "team_code": "DET",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 10,
+      "tpm_heat": 0,
+      "last_game": "8 PTS, 1 REB, 2 AST"
+    },
+    {
+      "name": "Javonte Green",
+      "team_code": "DET",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Elijah Harkless",
+      "team_code": "DET",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 33,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 2 AST"
+    },
+    {
+      "name": "Chaz Lanier",
+      "team_code": "DET",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 25,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Alex Morales",
+      "team_code": "ORL",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "3 PTS, 2 REB, 0 AST"
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Jase Richardson",
+      "team_code": "ORL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Dean Wade",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 40,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "5 PTS, 4 REB, 0 AST"
+    },
+    {
+      "name": "Rayan Rupert",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 33,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Moritz Wagner",
+      "team_code": "BKN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Larry Nance Jr.",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "7 PTS, 4 REB, 1 AST"
+    },
+    {
+      "name": "Jarace Walker",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 12,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "1 PTS, 3 REB, 0 AST"
+    },
+    {
+      "name": "Quenton Jackson",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 11,
+      "tpm_heat": 0,
+      "last_game": "13 PTS, 1 REB, 3 AST"
+    },
+    {
+      "name": "Braden Smith",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 42,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Bub Carrington",
+      "team_code": "WSH",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 14,
+      "last_game": "0 PTS, 2 REB, 2 AST"
+    },
+    {
+      "name": "Koa Peat",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Rasheer Fleming",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Jamaree Bouyea",
+      "team_code": "PHX",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Jae'Sean Tate",
+      "team_code": "HOU",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Bruce Thornton",
+      "team_code": "HOU",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "RayJ Dennis",
+      "team_code": "ATL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 25,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Gary Trent Jr.",
+      "team_code": "MIL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 16,
+      "last_game": "4 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Trendon Watford",
+      "team_code": "NO",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "4 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "DeAndre Jordan",
+      "team_code": "NO",
+      "pts_heat": 0,
+      "reb_heat": 50,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "3 PTS, 11 REB, 1 AST"
+    },
+    {
+      "name": "Karlo Matkovic",
+      "team_code": "NO",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "1 PTS, 3 REB, 0 AST"
+    },
+    {
+      "name": "Karim Lopez",
+      "team_code": "MEM",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Mohamed Diawara",
+      "team_code": "NY",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 12,
+      "last_game": "3 PTS, 4 REB, 1 AST"
+    },
+    {
+      "name": "Tyler Nickel",
+      "team_code": "NY",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "James Wiseman",
+      "team_code": "NY",
+      "pts_heat": 0,
+      "reb_heat": 25,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Isaiah Hartenstein",
+      "team_code": "OKC",
+      "pts_heat": 0,
+      "reb_heat": 100,
+      "ast_heat": 20,
+      "tpm_heat": 0,
+      "last_game": "10 PTS, 12 REB, 2 AST"
+    },
+    {
+      "name": "Micah Peavy",
+      "team_code": "OKC",
+      "pts_heat": 0,
+      "reb_heat": 20,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Brooks Barnhizer",
+      "team_code": "OKC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Alex Caruso",
+      "team_code": "OKC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 11,
+      "tpm_heat": 33,
+      "last_game": "5 PTS, 4 REB, 2 AST"
+    },
+    {
+      "name": "Nique Clifford",
+      "team_code": "OKC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Spencer Jones",
+      "team_code": "DEN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Caleb Martin",
+      "team_code": "DAL",
+      "pts_heat": 0,
+      "reb_heat": 11,
+      "ast_heat": 22,
+      "tpm_heat": 33,
+      "last_game": "7 PTS, 3 REB, 2 AST"
+    },
+    {
+      "name": "Moussa Cisse",
+      "team_code": "DAL",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Graham Ike",
+      "team_code": "GS",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Herbert Jones",
+      "team_code": "NO",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 20,
+      "last_game": "3 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Yves Missi",
+      "team_code": "NO",
+      "pts_heat": 0,
+      "reb_heat": 60,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "7 PTS, 5 REB, 0 AST"
     },
     {
       "name": "Jaron Pierre Jr.",
@@ -3260,35 +3449,8 @@
       "last_game": "0 PTS, 0 REB, 0 AST"
     },
     {
-      "name": "David Jones Garcia",
-      "team_code": "SA",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Simone Fontecchio",
-      "team_code": "MIA",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "10 PTS, 3 REB, 1 AST"
-    },
-    {
-      "name": "Nick Richards",
-      "team_code": "MIA",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Tre Donaldson",
-      "team_code": "MIA",
+      "name": "Pacome Dadiet",
+      "team_code": "NY",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
@@ -3296,283 +3458,40 @@
       "last_game": "0 PTS, 0 REB, 0 AST"
     },
     {
-      "name": "Grayson Allen",
-      "team_code": "CHA",
+      "name": "Adem Bona",
+      "team_code": "PHI",
       "pts_heat": 0,
-      "reb_heat": 16,
-      "ast_heat": 16,
-      "tpm_heat": 33,
-      "last_game": "13 PTS, 4 REB, 3 AST"
-    },
-    {
-      "name": "Jaylin Sellers",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
+      "reb_heat": 25,
       "ast_heat": 0,
-      "tpm_heat": 33,
-      "last_game": "13 PTS, 0 REB, 3 AST"
+      "tpm_heat": 0,
+      "last_game": "6 PTS, 3 REB, 1 AST"
     },
     {
-      "name": "Josh Minott",
-      "team_code": "BKN",
+      "name": "Clint Capela",
+      "team_code": "HOU",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 1 AST"
-    },
-    {
-      "name": "Terance Mann",
-      "team_code": "BKN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Zach Collins",
-      "team_code": "CHI",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "7 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Nikola Jovic",
-      "team_code": "MIA",
-      "pts_heat": 0,
-      "reb_heat": 16,
-      "ast_heat": 16,
-      "tpm_heat": 16,
-      "last_game": "12 PTS, 5 REB, 9 AST"
-    },
-    {
-      "name": "Cody Williams",
-      "team_code": "MIN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 1 AST"
-    },
-    {
-      "name": "Zyon Pullin",
-      "team_code": "MIN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "3 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Luka Garza",
-      "team_code": "BOS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Derrick White",
-      "team_code": "BOS",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 70,
-      "tpm_heat": 10,
-      "last_game": "16 PTS, 1 REB, 5 AST"
-    },
-    {
-      "name": "Baylor Scheierman",
-      "team_code": "BOS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "2 PTS, 2 REB, 2 AST"
-    },
-    {
-      "name": "Sam Hauser",
-      "team_code": "BOS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 30,
-      "last_game": "3 PTS, 2 REB, 1 AST"
+      "last_game": "0 PTS, 0 REB, 0 AST"
     },
     {
       "name": "Mitchell Robinson",
       "team_code": "BOS",
       "pts_heat": 0,
-      "reb_heat": 37,
+      "reb_heat": 42,
       "ast_heat": 0,
       "tpm_heat": 0,
       "last_game": "7 PTS, 15 REB, 0 AST"
     },
     {
-      "name": "Jordan Walsh",
-      "team_code": "BOS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 10,
-      "last_game": "2 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Hugo Gonzalez",
-      "team_code": "BOS",
-      "pts_heat": 0,
-      "reb_heat": 10,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "11 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Kyle Anderson",
-      "team_code": "TOR",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 3 REB, 3 AST"
-    },
-    {
-      "name": "Quinten Post",
-      "team_code": "MEM",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Chaney Johnson",
-      "team_code": "BKN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "7 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Moritz Wagner",
-      "team_code": "BKN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "GG Jackson",
-      "team_code": "MEM",
+      "name": "Duncan Robinson",
+      "team_code": "DET",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 33,
-      "last_game": "3 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Karim Lopez",
-      "team_code": "MEM",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 2 REB, 0 AST"
-    },
-    {
-      "name": "Yanic Konan Niederhauser",
-      "team_code": "LAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Cam Christie",
-      "team_code": "LAC",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Brandon Williams",
-      "team_code": "GS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 20,
-      "tpm_heat": 0,
-      "last_game": "13 PTS, 1 REB, 1 AST"
-    },
-    {
-      "name": "Gary Trent Jr.",
-      "team_code": "MIL",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 14,
-      "last_game": "4 PTS, 2 REB, 1 AST"
-    },
-    {
-      "name": "Ja'Kobi Gillespie",
-      "team_code": "SA",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Chris Cenac Jr.",
-      "team_code": "BOS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 5 REB, 2 AST"
-    },
-    {
-      "name": "Ron Harper Jr.",
-      "team_code": "BOS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
-    },
-    {
-      "name": "Alpha Diallo",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 2 REB, 1 AST"
-    },
-    {
-      "name": "Zeke Nnaji",
-      "team_code": "DEN",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "2 PTS, 1 REB, 0 AST"
-    },
-    {
-      "name": "Mike Conley",
-      "team_code": "BOS",
-      "pts_heat": 0,
-      "reb_heat": 0,
-      "ast_heat": 20,
-      "tpm_heat": 20,
-      "last_game": "3 PTS, 1 REB, 1 AST"
+      "last_game": "15 PTS, 2 REB, 2 AST"
     },
     {
       "name": "Tolu Smith",
@@ -3584,17 +3503,98 @@
       "last_game": "11 PTS, 10 REB, 0 AST"
     },
     {
-      "name": "Caleb Martin",
-      "team_code": "DAL",
+      "name": "Zack Austin",
+      "team_code": "CLE",
       "pts_heat": 0,
-      "reb_heat": 12,
-      "ast_heat": 25,
-      "tpm_heat": 37,
-      "last_game": "5 PTS, 3 REB, 4 AST"
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "6 PTS, 0 REB, 0 AST"
     },
     {
-      "name": "Rasheer Fleming",
-      "team_code": "PHX",
+      "name": "Leonard Miller",
+      "team_code": "CHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Dailyn Swain",
+      "team_code": "CHI",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "12 PTS, 2 REB, 3 AST"
+    },
+    {
+      "name": "Jarred Vanderbilt",
+      "team_code": "LAL",
+      "pts_heat": 0,
+      "reb_heat": 10,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 1 AST"
+    },
+    {
+      "name": "Nikola Vucevic",
+      "team_code": "ORL",
+      "pts_heat": 0,
+      "reb_heat": 25,
+      "ast_heat": 0,
+      "tpm_heat": 12,
+      "last_game": "0 PTS, 3 REB, 0 AST"
+    },
+    {
+      "name": "Cody Williams",
+      "team_code": "MIN",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 0 REB, 1 AST"
+    },
+    {
+      "name": "Gradey Dick",
+      "team_code": "LAC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Nikola Jovic",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 14,
+      "ast_heat": 14,
+      "tpm_heat": 14,
+      "last_game": "8 PTS, 2 REB, 3 AST"
+    },
+    {
+      "name": "Nick Richards",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "8 PTS, 3 REB, 1 AST"
+    },
+    {
+      "name": "Yang Hansen",
+      "team_code": "POR",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 2 REB, 1 AST"
+    },
+    {
+      "name": "Isaiah Evans",
+      "team_code": "MIN",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
@@ -3602,17 +3602,44 @@
       "last_game": "2 PTS, 0 REB, 0 AST"
     },
     {
-      "name": "Jamaree Bouyea",
-      "team_code": "PHX",
+      "name": "Dominick Barlow",
+      "team_code": "PHI",
+      "pts_heat": 0,
+      "reb_heat": 42,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "12 PTS, 5 REB, 2 AST"
+    },
+    {
+      "name": "Cam Christie",
+      "team_code": "LAC",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 1 AST"
+      "last_game": "0 PTS, 1 REB, 0 AST"
     },
     {
-      "name": "Moussa Cisse",
-      "team_code": "DAL",
+      "name": "Keshad Johnson",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 2 REB, 0 AST"
+    },
+    {
+      "name": "Tre Donaldson",
+      "team_code": "MIA",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Ja'Kobi Gillespie",
+      "team_code": "SA",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
@@ -3638,40 +3665,58 @@
       "last_game": "0 PTS, 0 REB, 0 AST"
     },
     {
-      "name": "Isaiah Evans",
-      "team_code": "MIN",
+      "name": "Jordan Clarkson",
+      "team_code": "NY",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "2 PTS, 0 REB, 0 AST"
+      "last_game": "5 PTS, 1 REB, 0 AST"
     },
     {
-      "name": "Hannes Steinbach",
-      "team_code": "CHA",
-      "pts_heat": 0,
-      "reb_heat": 33,
-      "ast_heat": 0,
-      "tpm_heat": 0,
-      "last_game": "10 PTS, 10 REB, 2 AST"
-    },
-    {
-      "name": "Ronald Holland II",
-      "team_code": "DET",
-      "pts_heat": 0,
-      "reb_heat": 20,
-      "ast_heat": 10,
-      "tpm_heat": 0,
-      "last_game": "8 PTS, 1 REB, 2 AST"
-    },
-    {
-      "name": "Duncan Robinson",
-      "team_code": "DET",
+      "name": "Dorian Finney-Smith",
+      "team_code": "ATL",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
-      "tpm_heat": 33,
-      "last_game": "15 PTS, 1 REB, 2 AST"
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Josh Dix",
+      "team_code": "OKC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 25,
+      "last_game": "3 PTS, 1 REB, 0 AST"
+    },
+    {
+      "name": "Nikola Topic",
+      "team_code": "OKC",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 0 REB, 1 AST"
+    },
+    {
+      "name": "Trayce Jackson-Davis",
+      "team_code": "TOR",
+      "pts_heat": 0,
+      "reb_heat": 16,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "0 PTS, 3 REB, 0 AST"
+    },
+    {
+      "name": "Kyle Anderson",
+      "team_code": "TOR",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "2 PTS, 3 REB, 3 AST"
     },
     {
       "name": "Malachi Smith",
@@ -3683,22 +3728,31 @@
       "last_game": "10 PTS, 3 REB, 0 AST"
     },
     {
-      "name": "Julian Reese",
-      "team_code": "NO",
+      "name": "Liam McNeeley",
+      "team_code": "CHA",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "0 PTS, 1 REB, 0 AST"
+      "last_game": "3 PTS, 2 REB, 0 AST"
     },
     {
-      "name": "Tyler Nickel",
-      "team_code": "NY",
+      "name": "Cameron Carr",
+      "team_code": "LAL",
       "pts_heat": 0,
       "reb_heat": 0,
       "ast_heat": 0,
       "tpm_heat": 0,
-      "last_game": "0 PTS, 0 REB, 0 AST"
+      "last_game": "9 PTS, 0 REB, 0 AST"
+    },
+    {
+      "name": "Kobe Brown",
+      "team_code": "IND",
+      "pts_heat": 0,
+      "reb_heat": 0,
+      "ast_heat": 0,
+      "tpm_heat": 0,
+      "last_game": "4 PTS, 0 REB, 1 AST"
     }
   ]
 }
